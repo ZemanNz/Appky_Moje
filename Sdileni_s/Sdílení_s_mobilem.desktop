@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Sdílení s mobilem
+Comment=Zapne lokální server pro sdílení dat do/z mobilu přes Wi-Fi
+Exec=/usr/bin/python3 /home/nik/Plocha/Programing/Web/Sdileni_s/app.py
+Icon=network-transmit-receive
+Terminal=false
+Type=Application
+Categories=Utility;Network;
+Categories=Utility;
