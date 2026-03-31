@@ -1,0 +1,1682 @@
+Delivered-To: nikzeman37@gmail.com
+Received: by 2002:a05:7208:550f:b0:fd:d73e:3079 with SMTP id t15csp652674rbf;
+        Fri, 13 Mar 2026 09:08:09 -0700 (PDT)
+X-Received: by 2002:a05:620a:319f:b0:8cd:8f94:259b with SMTP id af79cd13be357-8cdb5ac2ed3mr580221485a.33.1773418089367;
+        Fri, 13 Mar 2026 09:08:09 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1773418089; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ZT0jmHXKHwMXJwMZHAyalo5uvV56QJPoLtKI0Nwtf4ZVaPCuZH8uf2QvVqTWnL+TFO
+         uZ7BJTHdLJpPrYffbwZBSWzVSd0ZcQxzJIAbes1DGvFtDXFbOpNWib4p8Wn2+85gFOQl
+         dAlCtuAhnEsfVLyCH/+Jt5ki5PZvS4hoxBoxZbChuU7H3nFuCa2F+pJ+oUw0M2hw2gHf
+         wkMKPaQp/LCCrW/oGw1DUgbRzMUNeC8V6a9pju8fz7jNnVYbqM92pDxM+1OSGiUWgKZ4
+         CaZeg7rsowheEaOwk1AkOYWc60An5yfuy6bJD7k5uc3Ccw0XDEmcRvv9SkdoNTDCbM1V
+         1l5w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:precedence:form-sub:mime-version
+         :subject:message-id:to:reply-to:from:date:list-unsubscribe
+         :dkim-signature:dkim-signature;
+        bh=MktjAKWwBiaURljScKp8oZd6R9sM5lw94Dp5QhN/ZQU=;
+        fh=FFUwcEP/uWMpBQ1QYCxCfuCsYW9IIZY3aDy3lIcoF48=;
+        b=BZQIsBe3Z4lOPMRdmBUDsx9FxxpNoybBKIhS0t6iYbfF/LnVTCDNyFz7SJEe2KIseF
+         Q0CcFl4NgFaXbzwJ5kbjMbg+KTiPdOTOtKttIPggKrDy3kufordGRa7VV+O0awW+85VQ
+         vnFcA33jXDwfvwK/gwAbvNixeSl8OJJUqAiXKaiEBBJKfTzM0j5GSgwu76fVW+lkqz+p
+         4Nay6aVdfDu4EBgPFn2CqQszmnkxuseP0RDGszPM9REFQwFZx5AHVf2DAlzxNHnmVpcQ
+         UId2pvk0DZI9B50ABPQlSzqtJmzLbsKTJbc0rGg2RN2FFA8TdOBmDXfL1oOcW0Y28inQ
+         4krw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@bf03.hubspotemail.net header.s=hs1 header.b=EVMN+Z7z;
+       dkim=pass header.i=@xtb.cz header.s=hs1 header.b="S/j18zAI";
+       spf=pass (google.com: domain of 1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net designates 158.247.19.7 as permitted sender) smtp.mailfrom="1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=xtb.cz
+Return-Path: <1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net>
+Received: from bid46r9.bf03.hubspotemail.net (bid46r9.bf03.hubspotemail.net. [158.247.19.7])
+        by mx.google.com with ESMTPS id af79cd13be357-8cda21acc6esi897474685a.530.2026.03.13.09.08.08
+        for <nikzeman37@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 13 Mar 2026 09:08:09 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net designates 158.247.19.7 as permitted sender) client-ip=158.247.19.7;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@bf03.hubspotemail.net header.s=hs1 header.b=EVMN+Z7z;
+       dkim=pass header.i=@xtb.cz header.s=hs1 header.b="S/j18zAI";
+       spf=pass (google.com: domain of 1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net designates 158.247.19.7 as permitted sender) smtp.mailfrom="1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=xtb.cz
+Received: by 172.16.28.112 with SMTP id a0b9znrox27ui230r5sp5ff8w1q4fqw80mbhy1ir1je;
+        Fri, 13 Mar 2026 16:06:43 GMT
+DKIM-Signature: v=1; s=hs1; d=bf03.hubspotemail.net; 
+        i=@bf03.hubspotemail.net; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=MktjAKWwBiaURljScKp8oZd6R9sM5lw94Dp5QhN/ZQU=; 
+        b=EVMN+Z7zIrGbyJCPHNR9isRT1YA4vpq8BMEU1VDyW9cdVzSIEAUFzM25O6Iewa
+         mOgjx4pMr+ZDRURBGfBWJt7bc6IOhS/A0ckUiOhegIb4GRgq0CNv/HWGU+v3a40
+         SpfSKUyGF4Tgd2lmJAW9ircjo6w388hmsBH811qFFrjF6Orx+CKsdHABc1Nbp1W
+         xutycPhFQLjuarFalKFi2I512w/w3ZUJh/bcnU3Kg4qMD8iwQVuVz1/Nu1oNxiP
+         vx8bz7YBb5/x2fox7AVxUkWHRj4UjiHu2qngp4S/y+YfracbtbLwk67VsIRaDBB
+         OiTLXXPfCtD0Z/Xl9iXsdW5PRlZg==; q=dns/txt; t=1773418003; 
+        x=1773680803;
+DKIM-Signature: v=1; s=hs1; d=xtb.cz; i=@xtb.cz; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=MktjAKWwBiaURljScKp8oZd6R9sM5lw94Dp5QhN/ZQU=; 
+        b=S/j18zAI4G2R3r4lMHsIz1MDTJVu8AvvNINR4JaT9yl/o8OylREnWn09PDLKps
+         akVdgBzrbPc0+u4KDcXR8Odv4B0crn9nNj73fEcuD6xA7L8NwcoZqaGvaSP75ZV
+         tqhgIY5QQBPCnZQcD9t7Pvan+K1IeN1bloU3MnWVKeWt6HPrpRmUiHx824M9tnX
+         hpSE1Ymg0gMtNgbhxdkpowxqaPr5icex7Q1pSIo/3XSEW5d+ngZve5s+s53t6Rb
+         KNt7tEALc1PVPktspZDGqFY15NwD7fMzxSgGo3dKwYdg+VBHHvUOEVTqcNLWKhS
+         sJ6FD1o/P6K4WZhRuXlduWaW+mNQ==; q=dns/txt; t=1773418003; 
+        x=1773680803;
+Return-Path: <1axbhb14pocahxcl9vxr0z5u3qa6qj5ho4if04-nikzeman37=gmail.com@bf03.hubspotemail.net>
+X-HS-Cid: 1axe9a47cwnh1l9x1boo23omsu7p88kfswxodk
+List-Unsubscribe: <mailto:1axcvwqsgxygt97ovx16rgk3kfga1r81k2kz2w-nikzeman37=gmail.com@bf03.hubspotemail.net?subject=unsubscribe>, <https://cz.xtb.com/hs/subscription-preferences/v2/unsubscribe-all?data=W2nXS-N30h-zxW1StcpG43R1-fW2p74KL41tBj6W3LNh4x2x-rfqW3SKFS23dgQy-W1_crkG2YDsxqW2vM7RX4cGPXcW3bCvGv41TN7gW2-nm0D3T4zn7W2sBBxc1NCJP4W4rvCnP38ylx6W2WH8r-4mj_tdW23mm5F3Zx4V7W2D00LJ4pCcxWW30l1m025kYDPW2t7xnQ34vNS0W1BGlkd43T56hW1BMgN62vQVMpW1ZkY3w3Zx3bcW2vMYYK2KrrQFW2-GpHT1BcdySW3SBymG1N7d0QW1XcsRn3jdJdfW1LnlBQ3S_cskW1NfW6J4kFhSxW2zV9wX3yYGV2W4cGP211ZbPLQW2xZX481XgPb0W2vXCCR3BWnl3W3_DJRn3_Jp_5W38zyBG49Nqw1W2zPcvt1_txsGW23l6LH3z0WYMW4tDZ_d4hhR1jW41zvwM2vCySlW2Frv-83GQTZzW3dbBcH2qNndHW3GWTdG2YDR_wW3yQzdq47SJ7yW2-fGhK3BXHpYW2sPNPC1Xt-sYW2MX32536DjGbW2WvdXj2KHN8wW3dtxmw49slrtW2CqRLf2-GNfVW32gXYF1ZbPMqW3LRJDq25hrD5W1S8-gt1NlYL0W2xXSBl2vJxRGW3HdkVM1XtFb_W2qNLFc2YlVG1W21cJKF1Sl3KNW32kQZh2-bPlyW4fNmqP2B2PCXW36w3J_2zDptc0>
+Date: Fri, 13 Mar 2026 17:06:43 +0100
+From: =?UTF-8?Q?XTB_=C4=8Cesk=C3=A1_republika?= <sales@xtb.cz>
+Reply-To: sales@xtb.cz
+To: nikzeman37@gmail.com
+Message-ID: <1773418003128.4e9c5474-b109-4d3d-a110-e7a66e347d5c@bf03.hubspotemail.net>
+Subject: =?utf-8?Q?Tvorba_akciov=C3=A9ho_portfolia:_7._=C4=8D=C3=A1?=
+ =?utf-8?Q?st_=E2=80=93_Zdroje_informac=C3=AD_a_platforma?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_1034442_1924559791.1773418003450"
+Form-Sub: v=1; ip=none
+Precedence: bulk
+X-Report-Abuse-To: abuse@hubspot.com (see
+ https://policy.hubspot.com/abuse-complaints)
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: aebjfpz:aifltyjj:aib1s:HubSpot
+
+------=_Part_1034442_1924559791.1773418003450
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+D=C4=9Bkujeme V=C3=A1m za p=C5=99ihl=C3=A1=C5=A1en=C3=AD do investi=C4=8Dn=
+=C3=ADho kurzu od XTB. V tomto e-mailu naleznete sedmou =C4=8D=C3=A1st cel=
+=C3=A9ho cyklu.
+
+M=C3=A1te probl=C3=A9my p=C5=99i =C4=8Dten=C3=AD tohoto e-mailu? Klikn=C4=
+=9Bte zde (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64n=
+znSW3mxgk35LBNxqN6L2Zsl5m_5PW8wM7ks6lZ3pHW7zyJLd4WzsHSW8GGdpn48SJDlW8FDBsT5=
+ZVBScW7Ft77-2L3hlBW1LrTng5sHMQ1N2GnWxJh7q5fW85Zsg11L7DchW8_Qjkr7Db3YvW8ZR_v=
+C2-xwTkVvVMlM69TTY6W5Vbw2K2vRBzDW2_5BB847RR97W6F4ZWy1lNgFFW6Vs1d93rQKF3W6w8=
+gx_1p3kbJW5pMkS57jPzQGW5Tv0xM37MyRhW2vbXJ-4h3z99W3sPSCG7y9Px5W9gnHTh225k2GW=
+6X90Hp2c528MW7F4RL18cxdnbW973_Bq6vW0L4TJznr3Hw-75VxLrry1zT_h0W8h0jjM6ShjJ8M=
+WLJvqktH46W2Vx_lf7VwXylW8FPLpj845YnmW8bJGxG3Rc7PsW5m3YGz7xM042W2DW0hw6mbK_R=
+N7Zw4MF2njvhW65XdRW8S1zYDW32nWzR8jvM0kW96l3WZ6hlwZWW7nS84l48GWZ0VwJsBJ6bpvZ=
+8W3KhyP81nk3lJW1fKfcD6GslnLW6fjtJ097DJR9N7y5cWPNWS-ZW4Qw5pH59kfgmW6S_H763tK=
+0kPf1ZxH8j04 ) .
+
+Logo (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3=
+mxgk35LBNxqN6L2Zr83prCCW69sMD-6lZ3l8W3sGqsr2V5XmBN6zRmvm7QXB2W5ZxHWt3YjsGVW=
+4b6sB78XCDMSW4YpKrp3GWF5xW2V5-B66NCmDVW5xbMFd6rqgfSW6ZFqWx2HKBlYW460lhD2_nc=
+nxW8Zr4mk2pS19DW4-kdYh1Y1c5DW5K-YlM2KQMDCW6BXHrP6gm_LtW1S8b0q19F02ZW8W3f5d2=
+lYC6kW14wWVw64p_fYW2nz9295LKdC2W3T9pcM5s740WN6D91q1yZjQbW8wrZWJ97q5dSf3kFtl=
+j04 )
+
++420 800 900 110 (tel:+420%20800%20900%20110)
+
+Tvorba akciov=C3=A9ho portfolia
+
+7. =C4=8D=C3=A1st: Zdroje informac=C3=AD a platforma
+
+V tomto e-mailu naleznete sedmou (z=C3=A1v=C4=9Bre=C4=8Dnou) =C4=8D=C3=A1st=
+ cel=C3=A9ho kurzu, ve kter=C3=A9 se zam=C4=9B=C5=99=C3=ADme na zdroje info=
+rmac=C3=AD.
+
+7. =C4=8D=C3=A1st: Zdroje informac=C3=AD a platforma
+
+P=C5=98EHR=C3=81T 7. =C4=8C=C3=81ST KURZU (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3m5W8=
+vr-4g6P5snCW8qzjPK5clr2HW1x2bCn5lP3vBW3NcwXD3RsZYDN9bnSZhbBvdRW2PGSwp8JQ4ql=
+W3hzsKf6lVTTpW6hS3Nr8QvCRRW4ldLJT4FrhyhN41rcvW-bCGkW9d2G5y626jWBW21hWMG6LVv=
+93N5bp44qBpT5-W6fYqv6118XWhW8XVcxl4WK1wgN8H0PbwCbJn2W2W8jFl8hPgqLVbx0d_8gzV=
+f2W74fnyZ5wpN3CW5rH_xt4TDTZfW8ZgMjk2PGBqwN3YQnhk7R8fgW964LN41l8_GMW3h6Qm61P=
+Zq1XN3srbDFPRqSLW3v8Rsb61skGsW6qTFG_4fpmHQW1x_RrM3hvy_GW7R559w3FR4FCW6Zqs__=
+5ZRbtTW4Tcjxn8DYG3ZVcdt0f1wPN6DVGgwK41JzGccW811pLL2GT-Y3W8yj9VG44kYTYW44Dbv=
+24Dmt38W47bC0z53PKpkW5h1SsG3N1_x4VGmnj1394gdsW8Js-rT58bsy8W1SQh-q3LmL07W91z=
+zgs8cZN4-W5bPg_W8dJ9ZnN1Fw_q8_MSj6W7DXlVK4B8YpSW8VzLCg1rv2VZf8vjzKH04 )
+
+M=C5=AF=C5=BEete se tak=C3=A9 vr=C3=A1tit k p=C5=99edchoz=C3=ADm =C4=8D=C3=
+=A1stem:
+
+1. =C4=8D=C3=A1st: =C3=9Avod do sv=C4=9Bta akciov=C3=A9ho investov=C3=A1n=
+=C3=AD
+
+ZNOVU P=C5=98EHR=C3=81T 1. =C4=8C=C3=81ST (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3p7W4=
+lGnpr3L0nw4W86k7P-6Ry3XHW3Xf6jm6CpwF2W8d7c3_9bhnyGW6X_lps6WysXFW3SVTKF4fYtf=
+zW2YVmxv3TJL1nW3ZS1FQ1sJzlMVSS82m2MC86GW2tT0z82nPyRhW3zwNgW2kb1kYVVyfq781by=
+s6W3W85L15Cs8FNW71Yrtd9lhwntW68Nslz996vSxW5xxl758tqj2kW67prBg4cCvYVW1N6kJL7=
+nCGZdW8D-J3S15pv9BW46JRh-6rgv6MW1GMR-w6MFc7DW8V0FTh72cZ9nW1bTx3k3GrLdrVP66d=
+Y19sy1-W6VtvDn8DFVL7W3pDqsn4nbftVW2r98_22NShykW8fd88b6z-d_QW6CWsM84B0wcmW50=
+K8Kl4NNBlyW7hxNGw8-xWsTW8_hl143PkZptW9kCbdl5RrKY2W47Pvpf6Ll3kgW5vrTKv6lnz1z=
+W3vbF7c1SSTTgW4c6q59762S7mW52m4B-2syr2YW1L0Gn94-dH_7W42HJNC2DNZ6vW7nsyn36vl=
+drsW7LzktV3ZyDH6VfgsmS4bZbSvW5kv_T44Lcx69W45SF6f8dPT4NW84Dpf6144Lmrf6J9Z3b0=
+4 )
+
+2. =C4=8D=C3=A1st: Akcie a ETF
+
+ZNOVU P=C5=98EHR=C3=81T 2. =C4=8C=C3=81ST (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3lVW7=
+2K_x54tlrn4N7xFW9cFnGkKW8GVJKn5JpTq8W1wd_ns8BPCd2W4ZZtHZ3sLQnyW4VjRbn4h16d6=
+W1LG7wK3Gkzq3W7zMVc375SrqwV5w2fP5D1m6cW7tJPk-73LSSYW2xdX5w4ynlZ3W20tFFV6WFm=
+CCVdHSly10nWv4TlpHL5ffj6tW4ys-2v80MF5jW6mpXkQ3npR0vW8pjxxq5HX7FvW5pjbYf4f4L=
+CvW4swW9h1Zn35cW2sHH8m3fRRWSW4bKM1S8t1C8TW2tpQSQ5qx--0W5V2YzN3mV4mJW5ZshYk2=
+tvPmYW76nvkW1wZwXxVwb9GV2KCyhxW3zWrls1prQMGW3l3pSk1PZ9HxV2tXJp7lm4F8N1XHTpX=
+WmmSyW3qsWY76SbZRdV5QSCF3kJxbkW4x6L8C5SSVG5W4ymKKW5fqCNyN3ZRZ6w8rhlHW8BkRQS=
+9lmY0PW3G_8NH73m4G_W4ZW5nZ1SWBv0W84FY_C2SxY_vW8sHNmy2DGgHfW1x1xWF74nRDJW3rM=
+1hc80tqzkW7P_83l1QD0ByW3GC21H77bqLVW502Bt76XJWsTW4Btzfg7zZfxBf8pyWn004 )
+
+3. =C4=8D=C3=A1st: Co o=C4=8Dek=C3=A1vat od ETF?
+
+ZNOVU P=C5=98EHR=C3=81T 3. =C4=8C=C3=81ST (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3pPV6=
+_5Yx8f4wbyMX59Mbxh4mQW4kZ3N772Twd5N6g6LK7F-QZHW4dNNnW10mYgqW4Hs8gh7JH3T1W7F=
+0bB053jdWrVMxQnS1j9S24W8fgHBb4CT_GRW4rbvb76bcCBGW5Jj5wJ2Yz54fW3zd1D71STScDW=
+3bhZND6RRLJBW1r-hky3B013MW8Y4vfN2QBQLKW2bN1Hp3KZ93zVy-k8h8_Z48PN6Ddd-FQbgns=
+W61chHn1PNS11VGSdCJ30xRWVW31yMjg4qZ2PGW28ncDM7j6bSdW2hf4_s76_LggVXZJrp2fFQY=
+HW2pfMYN7BY-vCW7Cvj_p7rKLDKW5X1X3n5KxdVXW29CFvR5cSMBbN2cwtS76LXq9W6wWnlQ1P4=
+DFkVtSggf819pVpW1mtY7F57gHbsW5qKtcL7F-RvcW2xDlGC8CYz66W73pGrs8ShHJyW6bvY7Y4=
+qjpl2N9bFxz6QcYZbW4hWlrC5cY2QzW7Qm_Th1tT1JrW1B5BHF6b3T6tW1CbQt08bVdghW7MhDm=
+v8JTsLgW7zkNmd5PmThJW1dW9JF7ZsFFdW2K3R5j2bNrQ8W6W69Fl4K59Z4f8zKvj804 )
+
+4. =C4=8D=C3=A1st: Jak se orientovat v akc=C3=ADch?
+
+ZNOVU P=C5=98EHR=C3=81T 4. =C4=8C=C3=81ST (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3kWV9=
+TfHW2QGKmMN6P5D2HqlNYyW637MBs7N1098W2LbSD18ft6q_W3JnkVw1gbWjnW6TYQbX3Mm0bVW=
+208lBl49qxQnW7nPSPK1HTg1yW7rTc4-5fVxWTVqzv8f6tkjFrW1g00hS8qpwHBW8chhQn1VL09=
+8W3Qr15k8GPSm_N3ZDq8tV834yW3yQzmP3q5jkgW5HqWkf40nrBmW7-D7VS1MpYj_N86B0KZB_8=
+S3W1ZtGqG7k4dj6W3Mswxg2NwmTZM2-JLXTsF6VW8XYZkz7fd2JnW5zB2yZ3lQ3P2W49Q3Bd5GH=
+XpMN7C6HzbJTR4sW5vrFK54mdcyrW8LgrYQ7zNTxBW6WVsZJ84wDhKW3xFLXT3z3lbVW6z1vrg9=
+57DnnW1Mf80g1_1sWlW1DKbHc7tTjDYW4pFhZH6d-848W5jJ-H328bcm9W6pshpM63PfqYW71j8=
+VC2RcS7lW78RVgW3Nln3wW6h0R9w7H-wGNW1R1d7s94XfPcW6Z0vyl59zGg_W24WpQ23dCdSNW7=
+xvyBR4T95mcW2d6lB072gRkvW1YYJ8B3sXnVYW26Lsfc3LH8dCN43TNzDqxB39f39fkp604 )
+
+5. =C4=8D=C3=A1st: Z=C3=A1kladn=C3=AD finan=C4=8Dn=C3=AD ukazatele
+
+ZNOVU P=C5=98EHR=C3=81T 5. =C4=8C=C3=81ST (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3lSW7=
+QP6bM6Xs3zCVp-Gws2F_097W1MmVkv8CzZ1MW6dDKvL5dx9yDW7kHbkM2JBg2lW2nBDtT4-HKKL=
+W7pfXF0432zz0W6Bz3n31w1k15W6Z0Wdn7LkVL8W6v02K-20zrnpW55VJ0p5RPcygW5bxR3m5dv=
+WBlW1YmJ7C2vPtJvW3q5M2g4qq-NYW6dHJsL1MpWrrW3s87xD9bRvhSW2ScqGK4NQK_YW40ZJBs=
+3Bm8r_W6mnYNv3bcvskV4R1yT313pQXW47RCxj98W_kbVbkWvg1WyXp-N9cs2JKJfZ0CW39LD51=
+62r6sqW8YnfJv2Y0-n_W8c2vgj7d0dH1V7FTBK8nwR7NN8JVMMKhWk8pVK2Ftf1pQgN5W7DgLtJ=
+28Zp_dW3tnGCy3W6-w3W67CMT435MY9KW2vq4hg4P9t3ZW5xmDyh8w0zmJW5BHyxs7bbzztW8t1=
+snm5lCRWSW8M_GMG1_hypGN3X5yPgJNxtbW3mh6Qt4fvQ-KW61jDqG8NNkLjW5qwZPW4CP5bvW8=
+fgdws8-QrYnW19lB537DmDm_W5rbPHh25hb91W3pP94c8KlXLyW71kn0M15CGRhf4zlC6R04 )
+
+6. =C4=8D=C3=A1st: Na co myslet p=C5=99i investov=C3=A1n=C3=AD?
+
+ZNOVU P=C5=98EHR=C3=81T 6. =C4=8C=C3=81ST (https://cz.xtb.com/e3t/Ctc/GA+11=
+3/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5TDv4W95jVnq6lZ3lXW6=
+j8jxj2LYDyPW4nkg2Z3F50MbW9kHfhC3cpxBbW8RQyXb7MkqSjVZYJ2_799sGvW3z14TW90fVx5=
+N4h_qldJfX-kW8zZwhY4H_8YKN2HL2VrsbTkMW8VhGxn6c8_tYW8WJG3X4nZnc8W2zLHyV5fjhk=
+zW69mfYR3Vx-pXV7tD9h5-mWxDW1_Jc1l2XPfW2W1kmGD13dl7fJW7KNgPD1P764NW6JlxcS2wm=
+r-5VhcmBb6Bng05W2Mj-gV5pNG9qW20qWmJ5vjbMdW3DyYFF205DRdW2FqnBb6r3c8dW8763kq6=
+Cp9fJW9bm40f567f_pW5KdMvs66qnQ7W3rKtdv2D2hyhW5KpKW03vhqfBW8l2Z8w2nWxh-VGwnR=
+w5bhTrkN23BFdbC7hLSN82RHqMhrFYBVmP79T64QBXHW2lYSty2nzRN8N553n_CLZ_B4W2KsLY0=
+6y8T3GN7zBBz2YQfKqW5dTkpD4ByJCMW61cSQ_1QnbsHW1npdC57PmbyQW6KW7d62y1vgjW7k5t=
+1H2ZNh04W6H_k2M7lLK7nW1l_3zr4LJl_QW1Snnd01FnqltVpWV-W5p-sdBf4WqrXz04 )
+
+M=C3=A1te n=C4=9Bjak=C3=A9 dotazy?
+
+V p=C5=99=C3=ADpad=C4=9B jak=C3=BDchkoliv dotaz=C5=AF se na n=C3=A1s nev=C3=
+=A1hejte obr=C3=A1tit!
+
+P=C5=99ejeme V=C3=A1m =C3=BAsp=C4=9B=C5=A1n=C3=A9 obchodov=C3=A1n=C3=AD!
+
+XTB =C4=8Cesk=C3=A1 republika
+
+Tel: 800 900 110
+
+e-mail: sales@xtb.cz (mailto:sales@xtb.cz)
+
+F (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxg=
+k35LBNxqN6L2Zrs3prCCW6N1vHY6lZ3pCW3LTwx86h1_RfW8j7Kyg4PWg0zW22jjyt8PMmVvW6H=
+8lDk5P78QWW4GWpJh88D6D7V4tntR922x2yW1T6q5p1fVj1VW1Lzb3W8R-FgHW22hjPR7CLXF7W=
+87yyk_2_jKYnW64DLrB57bSDzW4yXXCP6cpL12VNqwBD6W_zkMW17vnCD3mXpB9W41qpvS2GSZJ=
+HW6XtQ9_6QsY9MW1_TF1K75KDj_W8kRcMd1br0Y7Vm8qF88zvPhYW7PyJ5B1QWc72W3gqCLr7qC=
+f0xW1gv3kJ7y995Df5s0Ftl04 )
+
+T (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxg=
+k35LBNxqN6L2Zr83prCCW69sMD-6lZ3m3W1SdjdJ4GFWQNW5q1KSP3cBzTlVLZr3v4MBXvZW4KZ=
+W0J2kZx61F78KBD1Sh2LW14W1pK6RWLhDW5cxSBK6lx0lyW4tRdXX9hSnjyW5Hg-Jz1wRcGpW1p=
+86zk7Rpl2YW8V9MdX3L5jy9W6jm1zM2qVkKsN1tcS51pGK1wW943Djx7CRhmVN6l-LPjbRx7hW2=
+pRfJk7x57cJW5PCPmb7djXb7W6ttwG679vcrjW49Gy1g37XwLzW1YwB8G1NhGW7f7Mj9Zv04 )
+
+G (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxg=
+k35LBNxqN6L2Zrs3prCCW6N1vHY6lZ3mkW515hBw3G0LyfW2XKZr74Y0pQXN6jXD0NqZHNcW2BS=
+H_y2Ntl63W64TllS8lx5mBW6QmWNY6W1BdQW3FjJ8074zH0WW2wjn9H78T5ZNN8jg2Hcskk4cW8=
+Grq_l2vllNzW78FjBf4Mz4xlN6P9FTQKtb1DW8m11Qs11z9lbW4-M72q6Dny5MN1F7zr5H-6n9N=
+354Dm3QWyZyW520ZCr7r6vrZN7ZyFDnWYKNXW4BQLZM4fX5RXW4YhF5T7jkw-7W7CLgJy8Z6KnB=
+W7lqgSH63XW8Xf1t29z804 )
+
+I (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxg=
+k35LBNxqN6L2Zrs3prCCW6N1vHY6lZ3n4W327R_22WkPXYW6s_qdX7PczG_W88RBKk2mn_jjN8x=
+h3GVvP80sW4tM_Wd3pR_qzW6NXH8Z35ktllW6n6gXs2JM3bSW7n9LQZ3_2HNJW8Wvnxf2FmlhRW=
+273qql73Ss0xW6ncv-g58zbq6W8MVSns7CfxkBN91F5tD4b75gW1n0-vw4R2xpSW3t0qhY52FxX=
+dW3TjcRm2R58Q-N7ljdFzZXj3cV2WNY76-bkY7W7Wppzl90PNH9W18xMWq4sxZbkW63Fnys7Zys=
+j0N71cm-_-_VtJdKcGlC04 )
+
+Rozd=C3=ADlov=C3=A9 smlouvy jsou komplexn=C3=AD n=C3=A1stroje a v d=C5=AFsl=
+edku pou=C5=BEit=C3=AD finan=C4=8Dn=C3=AD p=C3=A1ky jsou spojeny s vysok=C3=
+=BDm rizikem rychl=C3=A9ho vzniku finan=C4=8Dn=C3=AD ztr=C3=A1ty. U 75 % =
+=C3=BA=C4=8Dt=C5=AF retailov=C3=BDch investor=C5=AF do=C5=A1lo p=C5=99i obc=
+hodov=C3=A1n=C3=AD s rozd=C3=ADlov=C3=BDmi smlouvami u tohoto poskytovatele=
+ ke vzniku ztr=C3=A1ty. M=C4=9Bli byste zv=C3=A1=C5=BEit, zda rozum=C3=ADte=
+ tomu, jak rozd=C3=ADlov=C3=A9 smlouvy funguj=C3=AD, a zda si m=C5=AF=C5=BE=
+ete dovolit vysok=C3=A9 riziko ztr=C3=A1ty sv=C3=BDch finan=C4=8Dn=C3=ADch =
+prost=C5=99edk=C5=AF.
+
+P=C5=99i investi=C4=8Dn=C3=ADch rozhodnut=C3=ADch byste m=C4=9Bli pou=C5=BE=
+=C3=ADvat vlastn=C3=AD =C3=BAsudek. V=C3=ADce informac=C3=AD naleznete v Pr=
+ohl=C3=A1=C5=A1en=C3=AD o v=C4=9Bdom=C3=AD o investi=C4=8Dn=C3=ADch rizic=
+=C3=ADch, kter=C3=A9 je k dispozici na webov=C3=BDch str=C3=A1nk=C3=A1ch ht=
+tps://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LB=
+NxqN6L2Zrs3prCCW6N1vHY6lZ3lqVd_Zrx4XGWn5N661tFp9rN4FW2FwyR41BCSgKN1BRP4d6Ks=
+PvV66TYg5L4BWLVxcY-W3V-grCW7nkXd25z0pX0W37d5XG4FD59TW8WnVq861tn2kW7k9PwD2Pv=
+fS0W8GLg-j28jDbhW7pbq7Y17xZ9KW8flHxn3NjwVlVbvskX2zLH1SW8YtrWT2cs021W3B_8RG4=
+N52lgW99f60B3bH087W4fxB0Y6TSBBXW1w32XV19h4q6W6DV34f69TX-TW3csCKW7g5CxzN3VY4=
+qZR7Gqff4MvZdx04 (https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2f=
+CmCQ64nznSW3mxgk35LBNxqN6L2Zrs3prCCW6N1vHY6lZ3lqVd_Zrx4XGWn5N661tFp9rN4FW2F=
+wyR41BCSgKN1BRP4d6KsPvV66TYg5L4BWLVxcY-W3V-grCW7nkXd25z0pX0W37d5XG4FD59TW8W=
+nVq861tn2kW7k9PwD2PvfS0W8GLg-j28jDbhW7pbq7Y17xZ9KW8flHxn3NjwVlVbvskX2zLH1SW=
+8YtrWT2cs021W3B_8RG4N52lgW99f60B3bH087W4fxB0Y6TSBBXW1w32XV19h4q6W6DV34f69TX=
+-TW3csCKW7g5CxzN3VY4qZR7Gqff4MvZdx04 ) .
+
+Tato zpr=C3=A1va p=C5=99edstavuje obchodn=C3=AD informace a byla V=C3=A1m z=
+asl=C3=A1na, proto=C5=BEe jste souhlasili s p=C5=99ij=C3=ADm=C3=A1n=C3=ADm =
+t=C4=9Bchto informac=C3=AD od spole=C4=8Dnosti XTB S.A. a subjekt=C5=AF z k=
+apit=C3=A1lov=C3=A9 skupiny XTB.
+
+Korespondence je zaznamen=C3=A1v=C3=A1na a m=C5=AF=C5=BEe b=C3=BDt zp=C5=99=
+=C3=ADstupn=C4=9Bna na vy=C5=BE=C3=A1d=C3=A1n=C3=AD po dobu 5 let.
+
+Tento e-mail byl zasl=C3=A1n spole=C4=8Dnost=C3=AD XTB S.A., adresa: ul. Pr=
+osta 67, 00-838 Var=C5=A1ava, Polsko.
+
+_ _ _ _ _
+
+Obdr=C5=BEeli jste na=C5=A1i e-mailovou zpr=C3=A1vu, proto=C5=BEe jste se p=
+=C5=99ihl=C3=A1sili k odb=C4=9Bru informa=C4=8Dn=C3=ADho bulletinu. Aktuali=
+zujte odb=C4=9Bry e-mail=C5=AF (https://cz.xtb.com/hs/preferences-center/en=
+/page?data=3DW2nXS-N30h-GqW2CYGQQ41DvXPW365SJt2qV670W3ZHQCj47WK02W4ryzgt38y=
+PvQW2sB9353XPn1FW3XvXXv49SwLJW23rzcR2YfSMvW3jx6Dy1QlHSbW1_prY23JJLFyW2-CRgl=
+4rjHwnW4rzl6B2Kqf5yW3NSj191NlWm7W43Hc-42xLRCsW3W4NqN2-qqcXW1Y-mct2xB6vmW253=
+KQg2-N7wZW25dVwZ1QdWzdW3jcvKK1YZ0KBW2nXPQH2t49FrW2RlhFd3LPbVyW2qQp-13P7VXWW=
+34BV8m2zFM4cW1XwGMC20ZVLTW4fRhPP4pr5Y0W2sN85V349P3HW2RzQQB2xyy3NW3_KKpj1Z0s=
+GDW1L5Rqh3LG3RBW343XSf2zsf_qW43xfCB1SkdBWW4r9yzb2YpnYGW21lG-W3b1cb4W23jnyc3=
+LHpKLW2Kr0V_4hg-X3W3SMgQg2TsLc4W38ltVX1Vs-v6W3j8zHC3DN6lrW1_pr7w2B0bNSW1LCt=
+2W2Wrgr8W47y5kx34B0fNW41Kr_F2nGdR6W3T5TTm1V3Pt8W2WgXJS4cxFhcW32npxS3y-P-wW2=
+-C2vy1LdQGvW2xZ6N230t885W25kY-f41SwKvW2MDdFy3Kbq64W3gxJb32KTlrlW2qSyMP3QCCm=
+GW3-0cjL1ZbStqW4mKLT44fr0CyW4kt6_53XPT5yW3gyzP24ppsW70&_hsenc=3Dp2ANqtz-_p0=
+3NumXhbEpIj8oAM9_L2gmoVTGXyL3TTYSwq7AIJroTeItZzBPVGLS8rdkF7AurZfrHCAVtP3wwF=
+5tWJSUt4kN9VhA&_hsmi=3D321724557 ) abyste zvolili, kter=C3=BD newsletter ch=
+cete nad=C3=A1le dost=C3=A1vat, nebo se zaregistrujte do na=C5=A1ich inform=
+a=C4=8Dn=C3=ADch bulletin=C5=AF. Odhl=C3=A1sit se z ve=C5=A1ker=C3=A9 komun=
+ikace (https://cz.xtb.com/hs/preferences-center/en/direct?data=3DW2nXS-N30h=
+-GqW2CYGQQ41DvXPW365SJt2qV670W3ZHQCj47WK02W4ryzgt38yPvQW2sB9353XPn1FW3XvXXv=
+49SwLJW23rzcR2YfSMvW3jx6Dy1QlHSbW1_prY23JJLFyW2-CRgl4rjHwnW4rzl6B2Kqf5yW3NS=
+j191NlWm7W43Hc-42xLRCsW3W4NqN2-qqcXW1Y-mct2xB6vmW253KQg2-N7wZW25dVwZ1QdWzdW=
+3jcvKK1YZ0KBW2nXPQH2t49FrW2RlhFd3LPbVyW2qQp-13P7VXWW34BV8m2zFM4cW1XwGMC20ZV=
+LTW4fRhPP4pr5Y0W2sN85V349P3HW2RzQQB2xyy3NW3_KKpj1Z0sGDW1L5Rqh3LG3RBW343XSf2=
+zsf_qW43xfCB1SkdBWW4r9yzb2YpnYGW21lG-W3b1cb4W23jnyc3LHpKLW2Kr0V_4hg-X3W3SMg=
+Qg2TsLc4W38ltVX1Vs-v6W3j8zHC3DN6lrW1_pr7w2B0bNSW1LCt2W2Wrgr8W47y5kx34B0fNW4=
+1Kr_F2nGdR6W3T5TTm1V3Pt8W2WgXJS4cxFhcW32npxS3y-P-wW2-C2vy1LdQGvW2xZ6N230t88=
+5W25kY-f41SwKvW2MDdFy3Kbq64W3gxJb32KTlrlW2qSyMP3QCCmGW3-0cjL1ZbStqW4mKLT44f=
+r0CyW4kt6_53XPT5yW3gyzP24ppsW70&_hsenc=3Dp2ANqtz-_p03NumXhbEpIj8oAM9_L2gmoV=
+TGXyL3TTYSwq7AIJroTeItZzBPVGLS8rdkF7AurZfrHCAVtP3wwF5tWJSUt4kN9VhA&_hsmi=3D=
+321724557 ) .
+------=_Part_1034442_1924559791.1773418003450
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns=3D"http://www.w3.org/1999/xht=
+ml" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micros=
+oft-com:office:office"><head>
+        <title>INVESTI=C4=8CN=C3=8D KURZ: Z=C3=A1v=C4=9Bre=C4=8Dn=C3=A1 =C4=
+=8D=C3=A1st - kompletn=C3=AD e-book a workshop</title>
+        <meta property=3D"og:title" content=3D"INVESTI=C4=8CN=C3=8D KURZ: Z=
+=C3=A1v=C4=9Bre=C4=8Dn=C3=A1 =C4=8D=C3=A1st - kompletn=C3=AD e-book a works=
+hop">
+        <meta name=3D"twitter:title" content=3D"INVESTI=C4=8CN=C3=8D KURZ: =
+Z=C3=A1v=C4=9Bre=C4=8Dn=C3=A1 =C4=8D=C3=A1st - kompletn=C3=AD e-book a work=
+shop">
+        <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Du=
+tf-8">
+       =20
+        <style type=3D"text/css" id=3D"hs-inline-css" data-hse-element-inli=
+ned=3D"true">
+/*<![CDATA[*/
+  /* everything in this node will be inlined */
+  /* =3D=3D=3D=3D Page Styles =3D=3D=3D=3D */
+  body, #backgroundTable {
+      background-color: #f4f4f4; /* Use body to determine background color =
+*/
+      font-family: sans-serif;
+  }
+  #templateTable {
+      width: 600px;
+      background-color: #f4f4f4;
+      -webkit-font-smoothing: antialiased;
+  }
+  h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+      display:block;
+      font-weight:bold;
+      line-height:100%;
+      margin-top:0;
+      margin-right:0;
+      margin-bottom:10px;
+      margin-left:0;
+  }
+  h1, .h1 {
+      font-size:26px;
+  }
+  h2, .h2 {
+      font-size:20px;
+  }
+  h3, .h3 {
+      font-size:15px;
+  }
+  h4, .h4 {
+      font-size:13px;
+  }
+  h5, .h5 {
+      font-size:11px;
+  }
+  h6, .h6 {
+      font-size:10px;
+  }
+  /* =3D=3D=3D=3D Header Styles =3D=3D=3D=3D */
+  #headerTable {
+      background-color: #f4f4f4;
+      color:#37474f;
+      font-family:sans-serif;
+      font-size:10px;
+      line-height:120%;
+      text-align:right;
+      border-collapse: separate !important;
+      padding-right: 30px;
+  }
+  #headerTable a:link, #headerTable a:visited, /*Y*/ #headerTable a .yshort=
+cuts /*Y*/{
+      font-weight:normal;
+      text-decoration:underline;
+  }
+  /* =3D=3D=3D=3D Template Wrapper Styles =3D=3D=3D=3D */
+  #contentCell {
+      padding: 10px 20px;
+      background-color: #f4f4f4;
+  }
+  #contentTableOuter {
+      border-collapse: separate !important;
+      background-color: #f4f4f4;
+     =20
+      box-shadow: 0px 1px rgba(0, 0, 0, 0.1);
+     =20
+      padding: 30px;
+  }
+  #contentTableInner {
+      width: 600px;
+  }
+  /* =3D=3D=3D=3D Body Styles =3D=3D=3D=3D */
+  .bodyContent {
+      color:#37474f;
+      font-family:sans-serif;
+      font-size: 15px;
+      line-height:150%;
+      text-align:left;
+  }
+  /* =3D=3D=3D=3D Column Styles =3D=3D=3D=3D */
+  table.columnContentTable {
+      border-collapse:separate !important;
+      border-spacing:0;
+      background-color: #f4f4f4;
+  }
+  td.columnContent {
+      color:#37474f;
+      font-family:sans-serif;
+      font-size:15px;
+      line-height:120%;
+      padding-top:20px;
+      padding-right:20px;
+      padding-bottom:20px;
+      padding-left:20px;
+  }
+  /* =3D=3D=3D=3D Footer Styles =3D=3D=3D=3D */
+  #footerTable {
+      background-color: #f4f4f4;
+  }
+  #footerTable a {
+      color: #000000;
+  }
+  #footerTable {
+      color:#000000;
+      font-family:sans-serif;
+      font-size:12px;
+      line-height:120%;
+      padding-top:20px;
+      padding-right:20px;
+      padding-bottom:20px;
+      padding-left:20px;
+      text-align:center;
+  }
+  #footerTable a:link, #footerTable a:visited, /*Y*/ #footerTable a .yshort=
+cuts /*Y*/{
+      font-weight:normal;
+      text-decoration:underline;
+  }
+  .hs-image-social-sharing-24 {
+      max-width: 24px;
+      max-height: 24px;
+  }
+  /* =3D=3D=3D=3D Standard Resets =3D=3D=3D=3D */
+  .ExternalClass{
+      width:100%;
+  } /* Force HM to display emails at full width */
+  .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass fon=
+t, .ExternalClass td, .ExternalClass div {
+      line-height: 100%;
+  } /* Force HM to display normal line spacing */
+  body, table, td, p, a, li, blockquote{
+      -webkit-text-size-adjust:100%;
+      -ms-text-size-adjust:100%;
+  } /* Prevent WebKit and Windows mobile changing default text sizes */
+  table, td {
+      mso-table-lspace:0pt;
+      mso-table-rspace:0pt;
+  } /* Remove spacing between tables in Outlook 2007 and up */
+  img {
+      vertical-align: bottom;
+      -ms-interpolation-mode:bicubic;
+  } /* Allow smoother rendering of resized image in Internet Explorer */
+  /* Reset Styles */
+  body {
+      margin:0;
+      padding:0;
+  }
+  table {
+      border-collapse:collapse !important;
+  }
+  body, #backgroundTable, #bodyCell{
+      height:100% !important;
+      margin:0;
+      padding:0;
+      width:100% !important;
+  }
+  a:link, a:visited {
+      border-bottom: none;
+  }
+  /* iOS automatically adds a link to addresses */
+  /* Style the footer with the same color as the footer text */
+  #footer a {
+      color: #000000;;
+      -webkit-text-size-adjust: none;
+      text-decoration: underline;
+      font-weight: normal
+  }
+/*]]>*/
+</style>
+        <!--[if !mso]><!-- -->
+<style type=3D"text/css">
+/*<![CDATA[*/
+  /* =3D=3D=3D=3D Mobile Styles =3D=3D=3D=3D */
+  /* Constrain email width for small screens */
+  @media screen and (max-width: 650px) {
+      table#backgroundTable {
+          width: 95% !important;
+      }
+      table#templateTable {
+          max-width:600px !important;
+          width:100% !important;
+      }
+      table#contentTableInner {
+          max-width:600px !important;
+          width:100% !important;
+      }
+      /* Makes image expand to take 100% of width*/
+      img {
+          width: 100% !important;
+          height: auto !important;
+      }
+      #contentCell {
+          padding: 10px 10px !important;
+      }
+      #headerTable {
+          padding-right: 15.0px !important;
+      }
+      #contentTableOuter {
+          padding: 15.0px !important;
+      }
+  }
+  @media only screen and (max-width: 480px) {
+      /* =3D=3D=3D=3D Client-Specific Mobile Styles =3D=3D=3D=3D */
+      body, table, td, p, a, li, blockquote{
+          -webkit-text-size-adjust:none !important;
+      } /* Prevent Webkit platforms from changing default text sizes */
+      body{
+          width:100% !important;
+          min-width:100% !important;
+      } /* Prevent iOS Mail from adding padding to the body */
+      /* =3D=3D=3D=3D Mobile Reset Styles =3D=3D=3D=3D */
+      td#bodyCell {
+          padding:10px !important;
+      }
+      /* =3D=3D=3D=3D Mobile Template Styles =3D=3D=3D=3D */
+      table#templateTable {
+          max-width:600px !important;
+          width:100% !important;
+      }
+      table#contentTableInner {
+          max-width:600px !important;
+          width:100% !important;
+      }
+      /* =3D=3D=3D=3D Image Alignment Styles =3D=3D=3D=3D */
+      h1, .h1 {
+          font-size:26px !important;
+          line-height:125% !important;
+      }
+      h2, .h2 {
+          font-size:20px !important;
+          line-height:125% !important;
+      }
+      h3, .h3 {
+          font-size:15px !important;
+          line-height:125% !important;
+      }
+      h4, .h4 {
+          font-size:13px !important;
+          line-height:125% !important;
+      }
+      h5, .h5 {
+          font-size:11px !important;
+          line-height:125% !important;
+      }
+      h6, .h6 {
+          font-size:10px !important;
+          line-height:125% !important;
+      }
+      .hide {
+          display:none !important;
+      } /* Hide to save space */
+      /* =3D=3D=3D=3D Body Styles =3D=3D=3D=3D */
+      td.bodyContent {
+          font-size:16px !important;
+          line-height:145% !important;
+      }
+      /* =3D=3D=3D=3D Footer Styles =3D=3D=3D=3D */
+      td#footerTable {
+          padding-left: 0px !important;
+          padding-right: 0px !important;
+          font-size:12px !important;
+          line-height:145% !important;
+      }
+      /* =3D=3D=3D=3D Image Alignment Styles =3D=3D=3D=3D */
+      table.alignImageTable {
+          width: 100% !important;
+      }
+      td.imageTableTop {
+          display: none !important;
+          /*padding-top: 10px !important;*/
+      }
+      td.imageTableRight {
+          display: none !important;
+      }
+      td.imageTableBottom {
+          padding-bottom: 10px !important;
+      }
+      td.imageTableLeft {
+          display: none !important;
+      }
+      /* =3D=3D=3D=3D Column Styles =3D=3D=3D=3D */
+      td.column {
+          display: block !important;
+          width: 100% !important;
+          padding-top: 0 !important;
+          padding-right: 0 !important;
+          padding-bottom: 0 !important;
+          padding-left: 0 !important;
+      }
+      td.columnContent {
+          font-size:14px !important;
+          line-height:145% !important;
+          padding-top: 10px !important;
+          padding-right: 10px !important;
+          padding-bottom: 10px !important;
+          padding-left: 10px !important;
+      }
+      #contentCell {
+          padding: 10px 0px !important;
+      }
+      #headerTable {
+          padding-right: 15.0px !important;
+      }
+      #contentTableOuter {
+          padding: 15.0px !important;
+      }
+  }
+/*]]>*/
+</style>
+<!--<![endif]-->
+        <style type=3D"text/css" id=3D"hs-inline-css">
+    #headerTable {
+        padding-right: 0 !important;
+    }
+    #headerTable td {
+        /*padding: 0 !important;*/
+    }
+    #contentCell {
+    }
+    #contentTableOuter,
+    #contentCell {
+        padding: 0 !important;
+        border: none !important;
+    }
+    #templateTable, #contentTableInner {
+        width:560px !important;
+    }
+/* Reset styles */=20
+body { margin: 0; padding: 0; min-width: 100%; width: 100% !important; heig=
+ht: 100% !important;}
+body, table, td, div, p, a { -webkit-font-smoothing: antialiased; text-size=
+-adjust: 100%; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; =
+line-height: 120%; }
+table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: =
+collapse !important; border-spacing: 0; }
+img { width: auto !important; height: auto! important;border: 0; line-heigh=
+t: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicu=
+bic; }
+#outlook a { padding: 0; }
+.ReadMsgBody { width: 100%; } .ExternalClass { width: 100%; }
+.ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font,=
+ .ExternalClass td, .ExternalClass div { line-height: 100%; }
+/* Set color for auto links (addresses, dates, etc.) */=20
+a, a:hover {
+=09color: #127DB3;
+}
+.footer a, .footer a:hover {
+=09color: #999999;
+}
+.container, .wrapper{
+    margin-right: 0;
+    margin-left: 0;
+}
+body { margin:0 !important; }
+div[style*=3D"margin: 16px 0"] { margin:0 !important; font-size:100% !impor=
+tant; }
+ =09</style>
+        <!--[if gte mso 9]>
+          <xml>
+            <o:OfficeDocumentSettings>
+              <o:AllowPNG/>
+              <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+          </xml>
+        <![endif]-->
+    <meta name=3D"generator" content=3D"HubSpot"><meta property=3D"og:url" =
+content=3D"https://cz.xtb.com/investi=C4=8Dn=C3=AD-kurz-z=C3=A1v=C4=9Bre=C4=
+=8Dn=C3=A1-=C4=8D=C3=A1st-kompletn=C3=AD-e-book-a-workshop"><meta name=3D"x=
+-apple-disable-message-reformatting"><meta name=3D"robots" content=3D"noind=
+ex,follow"></head>
+    <body class=3D"" style=3D"background-color:#f4f4f4; font-family:sans-se=
+rif; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; height:100% =
+!important; margin:0; padding:0; width:100% !important" leftmargin=3D"0" ma=
+rginwidth=3D"0" topmargin=3D"0" marginheight=3D"0" offset=3D"0" bgcolor=3D"=
+#f4f4f4">
+        <!-- Preview text (text which appears right after subject) -->
+        <div id=3D"preview_text" style=3D"display:none;font-size:1px;color:=
+#f4f4f4;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hid=
+den;">
+            D=C4=9Bkujeme V=C3=A1m za p=C5=99ihl=C3=A1=C5=A1en=C3=AD do inv=
+esti=C4=8Dn=C3=ADho kurzu od XTB. V tomto e-mailu naleznete sedmou =C4=8D=
+=C3=A1st cel=C3=A9ho cyklu.
+        </div>
+        <!--  The  backgroundTable table manages the color of the backgroun=
+d and then the templateTable maintains the body of=20
+        the email template, including preheader & footer. This is the only =
+table you set the width of to, everything else is set to=20
+        100% and in the CSS above. Having the width here within the table i=
+s just a small win for Lotus Notes. -->
+        <!-- Begin backgroundTable --> =20
+        <table align=3D"center" bgcolor=3D"#f4f4f4" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" height=3D"100%" width=3D"100%" id=3D"backgroundTa=
+ble" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso=
+-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse !importan=
+t; background-color:#f4f4f4; font-family:sans-serif; height:100% !important=
+; margin:0; padding:0; width:100% !important">
+            <tbody><tr>
+                <td align=3D"center" valign=3D"top" id=3D"bodyCell" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; height:100% !important; margin:0; padding:0;=
+ width:100% !important" height=3D"100%" width=3D"100%"> <!-- When nesting t=
+ables within a TD, align center keeps it well, centered. -->
+                    <!-- Begin Template Container -->
+                    <!-- This holds everything together in a nice container=
+ -->
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ id=3D"templateTable" style=3D"-webkit-text-size-adjust:100%; -ms-text-size=
+-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:c=
+ollapse !important; width:600px; background-color:#f4f4f4; -webkit-font-smo=
+othing:antialiased" width=3D"600" bgcolor=3D"#f4f4f4">
+                        <tbody><tr>
+                            <td align=3D"center" valign=3D"top" style=3D"-w=
+ebkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0p=
+t; mso-table-rspace:0pt">
+                                <!-- Begin Template Preheader -->
+                                <div class=3D"header-container-wrapper">
+</div><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" id=3D"headerTable" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-=
+adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; background-color:#=
+f4f4f4; color:#37474f; font-family:sans-serif; font-size:10px; line-height:=
+120%; text-align:right; border-collapse:separate !important; padding-right:=
+30px" bgcolor=3D"#f4f4f4" align=3D"right">
+                                    <tbody><tr>
+<td align=3D"left" valign=3D"top" class=3D"bodyContent" width=3D"100%" cols=
+pan=3D"12" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100=
+%; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#37474f; font-family:s=
+ans-serif; font-size:15px; line-height:150%; text-align:left">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" clas=
+s=3D"templateColumnWrapper" style=3D"-webkit-text-size-adjust:100%; -ms-tex=
+t-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-coll=
+apse:collapse !important">
+            <tbody><tr>
+<td valign=3D"top" colspan=3D"12" width=3D"100.0%" class=3D" column" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; width:100.0%; text-align:left; padding:0; fo=
+nt-family:sans-serif; font-size:15px; line-height:1.5em; color:#37474f" ali=
+gn=3D"left">
+<div class=3D"widget-span widget-type-email_view_as_web_page " style=3D"" d=
+ata-widget-type=3D"email_view_as_web_page">
+<div style=3D"padding-top: 15px; font-family: Geneva, Verdana, Arial, Helve=
+tica, sans-serif; text-align: right; font-size: 9px; line-height: 1.34em; c=
+olor: #000000;"><span>M=C3=A1te probl=C3=A9my p=C5=99i =C4=8Dten=C3=AD toho=
+to e-mailu? Klikn=C4=9Bte</span><span>&nbsp;<a target=3D"_blank" href=3D"ht=
+tps://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LB=
+NxqN6L2Zsl5nR3bW8wM7ks6lZ3nLVqZ6sC4LMKzrW4VVtT897hbGPW5qVFWG1trgzMW4kZndV97=
+mBgQW87Vlsq5gr-VPVjlWns4LhxVZW8bF2K24bYY_tW7d7sbw2tTnlCW7vLVJm9dlRwMW66B4Kf=
+4kRpkbW5TWhc08l7Z-kVGcLBN14gCrYVWZDgg6YcLmPN1Mr4M3VHpY3W1D2Dyf8V1D49W4SBg2b=
+133jzfW90mtpn6cCtrXN5VgKysT9_gsN6Fdrv-cv4b3W7-bGbp90B6WTV-3YxK8fYBYrW7gSP8x=
+1yLnh6N1CfgpdlwyM_W2dd2mQ3wQGzyW33Yrf46k7gvFW3kw0yS4f52HmW8zdY7n3ftYwqW44H2=
+dV23F6QvW3MHqK85BKC5DW53qH2c49CK5bW6cY2mP3Y9n03W5gcSzC7kXKY6N2sGZnDHDND7W5d=
+VBl8553YCHW7rSrFn58djvfW4w4fTD1MgCXrW6yjfFR2-RBfcW5d-YQ43MYCk_W6kcrcn2g4DmT=
+W8NF2431MmyQBN6rM_KcNNr8ZW6vXVjT41Vc-tW23WClf2_XFqyW1sChd03qYKYtf5_xWGg04" =
+style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; undefine=
+d" data-viewaswebpage=3D"true" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"=
+6KYBxKxA">zde</a></span>.</div>
+</div><!--end widget-span -->
+   </td>
+           </tr>
+    </tbody></table>
+   </td>
+</tr>
+<!--end header wrapper -->
+                                </tbody></table>
+                                <!-- End Template Preheader -->
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align=3D"center" valign=3D"top" id=3D"conte=
+ntCell" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; =
+mso-table-lspace:0pt; mso-table-rspace:0pt; padding:10px 20px; background-c=
+olor:#f4f4f4" bgcolor=3D"#f4f4f4">
+                                <!-- Begin Template Wrapper -->
+                                <!-- This separates the preheader which usu=
+ally contains the "open in browser, etc" content
+                                from the actual body of the email. Can alte=
+rnatively contain the footer too, but I choose not
+                                to so that it stays outside of the border. =
+-->
+                                <table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" id=3D"contentTableOuter" style=3D"-webkit-text-=
+size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-tabl=
+e-rspace:0pt; border-collapse:separate !important; background-color:#f4f4f4=
+; box-shadow:0px 1px rgba(0, 0, 0, 0.1); padding:30px; border:1px solid #ce=
+cece; border-bottom:1px solid #aeaeae" bgcolor=3D"#f4f4f4">
+                                    <tbody><tr>
+                                        <td align=3D"center" valign=3D"top"=
+ style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-tab=
+le-lspace:0pt; mso-table-rspace:0pt">
+                                            <div class=3D"body-container-wr=
+apper">
+</div><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"content=
+TableInner" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:10=
+0%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse !i=
+mportant; width:600px" width=3D"600">
+                                                <tbody><tr>
+<td align=3D"left" valign=3D"top" class=3D"bodyContent" width=3D"100%" cols=
+pan=3D"12" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100=
+%; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#37474f; font-family:s=
+ans-serif; font-size:15px; line-height:150%; text-align:left">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" clas=
+s=3D"templateColumnWrapper" style=3D"-webkit-text-size-adjust:100%; -ms-tex=
+t-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-coll=
+apse:collapse !important">
+            <tbody><tr>
+<td valign=3D"top" colspan=3D"12" width=3D"100.0%" class=3D" column" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; width:100.0%; text-align:left; padding:0; fo=
+nt-family:sans-serif; font-size:15px; line-height:1.5em; color:#37474f" ali=
+gn=3D"left">
+<div class=3D"widget-span widget-type-custom_widget " style=3D"" data-widge=
+t-type=3D"custom_widget">
+<div class=3D"layout-widget-wrapper">
+<div id=3D"hs_cos_wrapper_module_151134717228512" class=3D"hs_cos_wrapper h=
+s_cos_wrapper_widget hs_cos_wrapper_type_custom_widget" style=3D"color: inh=
+erit; font-size: inherit; line-height: inherit;" data-hs-cos-general-type=
+=3D"widget" data-hs-cos-type=3D"custom_widget"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" align=3D"center" width=3D"100%" style=3D"-webki=
+t-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; m=
+so-table-rspace:0pt; border-collapse:collapse; border-spacing:0; padding:0;=
+ width:100%; max-width:560px" class=3D"wrapper">
+=09<tbody><tr>
+=09=09<td align=3D"left" valign=3D"middle" style=3D"-webkit-text-size-adjus=
+t:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0=
+pt; border-collapse:collapse; border-spacing:0; margin:0; padding:0; paddin=
+g-left:1.25%; padding-right:1.25%; width:20%; padding-top:20px; padding-bot=
+tom:20px" width=3D"20%">
+=09=09=09<!-- LOGO -->
+=09=09=09<a target=3D"_blank" style=3D"-webkit-text-size-adjust:100%; -ms-t=
+ext-size-adjust:100%; text-decoration:none" href=3D"https://cz.xtb.com/e3t/=
+Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2Zrs3qgz0W6N1vH=
+Y6lZ3pRW1B3Crx434sN2W4PmwQ_41tT1-W5k2zqz5x7p2yW3kC_Gn1WT4dhW6jKNyV4T3cpLV7R=
+hkC45FwCJW183nYV1WyP40W3917rC7-MlJ-W5fVPJg2qBv8jW67Zzcb28LH9JW7CFDtZ2S4PD7W=
+624h2g3JfJNbW41Pf3125dLV7W4XVxFt77YzXRW5mFBBG5mm7ZtVT7XVx2jrqr2W8gDWQj2wmQ9=
+jW2j3n7367NxYpW2nrNwG6NLFQNW99MC8s6cqvPzVsF1Z96CBZVTW25hysN7WBhqNf5mxbj804"=
+ data-hs-link-id=3D"0" data-hs-link-id-v2=3D"AecAXsuf"><img border=3D"0" vs=
+pace=3D"0" hspace=3D"0" src=3D"https://cz.xtb.com/hs-fs/hubfs/logo%202024%2=
+0email%20final.png?width=3D266&amp;height=3D100&amp;upscale=3Dtrue&amp;name=
+=3Dlogo%202024%20email%20final.png" width=3D"103" height=3D"auto" alt=3D"Lo=
+go" title=3D"Logo" style=3D"vertical-align:bottom; width:103px !important; =
+height:auto !important; color:#000000; font-size:10px; margin:0; padding:0;=
+ outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; border=
+:none; display:inline-block; text-decoration:none"></a>
+=09=09</td>
+=09=09<td align=3D"right" valign=3D"middle" style=3D"-webkit-text-size-adju=
+st:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:=
+0pt; border-collapse:collapse; border-spacing:0; margin:0; padding:0; paddi=
+ng-left:1.25%; padding-right:1.25%; width:80%; padding-top:20px; padding-bo=
+ttom:20px" width=3D"80%">
+            <span style=3D"display: inline-block; font-family: 'Roboto',Ari=
+al,sans-serif; font-size: 16px; color: #374750;">
+           =20
+            <a href=3D"tel:+420%20800%20900%20110" style=3D"-webkit-text-si=
+ze-adjust:100%; -ms-text-size-adjust:100%; display:inline-block; text-decor=
+ation:none; vertical-align:middle; text-decoration:none !important; color:#=
+374750 !important" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"+yl6iHOm" ta=
+rget=3D"_blank">
+           =20
+                <img src=3D"https://cdn2.hubspot.net/hub/487962/hubfs/1_img=
+/phone.png?width=3D30&amp;height=3D30&amp;upscale=3Dtrue&amp;name=3Dphone.p=
+ng" width=3D"15" height=3D"15" alt=3D"phone.png" style=3D"-ms-interpolation=
+-mode:bicubic; vertical-align:middle; max-width:15px !important; width:15px=
+ !important; max-height:15px !important; height:15px !important; padding-bo=
+ttom:2px">
+           =20
+            +420 800 900 110</a>
+            </span>
+=09=09</td>
+=09</tr>
+</tbody></table></div>
+</div><!--end layout-widget-wrapper -->
+</div><!--end widget-span -->
+   </td>
+           </tr>
+    </tbody></table>
+   </td>
+</tr>
+<tr>
+<td align=3D"left" valign=3D"top" class=3D"bodyContent" width=3D"100%" cols=
+pan=3D"12" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100=
+%; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#37474f; font-family:s=
+ans-serif; font-size:15px; line-height:150%; text-align:left">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" clas=
+s=3D"templateColumnWrapper" style=3D"-webkit-text-size-adjust:100%; -ms-tex=
+t-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-coll=
+apse:collapse !important">
+            <tbody><tr>
+<td valign=3D"top" colspan=3D"12" width=3D"100.0%" class=3D" column" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; width:100.0%; text-align:left; padding:0; fo=
+nt-family:sans-serif; font-size:15px; line-height:1.5em; color:#37474f" ali=
+gn=3D"left">
+<div class=3D"widget-span widget-type-custom_widget " style=3D"" data-widge=
+t-type=3D"custom_widget">
+<div class=3D"layout-widget-wrapper">
+<div id=3D"hs_cos_wrapper_module_151134717866216" class=3D"hs_cos_wrapper h=
+s_cos_wrapper_widget hs_cos_wrapper_type_custom_widget" style=3D"color: inh=
+erit; font-size: inherit; line-height: inherit;" data-hs-cos-general-type=
+=3D"widget" data-hs-cos-type=3D"custom_widget"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" align=3D"center" bgcolor=3D"#FFFFFF" width=3D"1=
+00%" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso=
+-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; border-s=
+pacing:0; padding:0; width:100%; max-width:560px" class=3D"container">
+=09<!-- HEADER -->
+=09<!-- Set text color and font family ("sans-serif" or "Georgia, serif") -=
+->
+=09<tbody><tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-left:6.25%; padding-right:6.25%; width:87.5%; font-size:24px; font-weight:=
+bold; line-height:130%; padding-top:25px; color:#37474f; font-family:'Robot=
+o',Arial,sans-serif" class=3D"header" width=3D"87.5%">
+=09=09=09=09Tvorba akciov=C3=A9ho portfolia
+=09=09</td>
+=09</tr>
+=09
+=09<!-- SUBHEADER -->
+=09<!-- Set text color and font family ("sans-serif" or "Georgia, serif") -=
+->
+=09<tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-bottom:3px; padding-left:6.25%; padding-right:6.25%; width:87.5%; font-siz=
+e:18px; font-weight:300; line-height:150%; padding-top:5px; color:#37474f; =
+font-family:'Roboto',Arial,sans-serif" class=3D"subheader" width=3D"87.5%">
+=09=09=09=097. =C4=8D=C3=A1st: Zdroje informac=C3=AD a platforma
+=09=09</td>
+=09</tr>
+=09<!-- HERO IMAGE -->
+=09<!-- Image text color should be opposite to background color. Set your u=
+rl, image src, alt and title. Alt text should fit the image size. Real imag=
+e size should be x2 (wrapper x2). Do not set height for flexible images (in=
+cluding "auto"). URL format: http://domain.com/?utm_source=3D0&utm_medium=
+=3Demail&utm_content=3D0&utm_campaign=3D0 -->
+=09
+=09=09<tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-top:20px" class=3D"hero"><img border=3D"0" vspace=3D"0" hspace=3D"0" src=
+=3D"https://cz.xtb.com/hs-fs/hubfs/Stock%20Portfolio%20-%20Trading%20Course=
+%20MH.png?width=3D1120&amp;upscale=3Dtrue&amp;name=3DStock%20Portfolio%20-%=
+20Trading%20Course%20MH.png" alt=3D"Please enable images to view this conte=
+nt" title=3D"Stock Portfolio - Trading Course MH" width=3D"560" style=3D"ve=
+rtical-align:bottom; width:100% !important; max-width:560px; color:#000000;=
+ font-size:13px; margin:0; padding:0; outline:none; text-decoration:none; -=
+ms-interpolation-mode:bicubic; border:none; display:block"></td>
+=09    </tr>
+=09
+<!-- End of WRAPPER -->
+</tbody></table></div>
+</div><!--end layout-widget-wrapper -->
+</div><!--end widget-span -->
+   </td>
+           </tr>
+    </tbody></table>
+   </td>
+</tr>
+<tr>
+<td align=3D"left" valign=3D"top" class=3D"bodyContent" width=3D"100%" cols=
+pan=3D"12" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100=
+%; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#37474f; font-family:s=
+ans-serif; font-size:15px; line-height:150%; text-align:left">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" clas=
+s=3D"templateColumnWrapper" style=3D"-webkit-text-size-adjust:100%; -ms-tex=
+t-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-coll=
+apse:collapse !important">
+            <tbody><tr>
+<td valign=3D"top" colspan=3D"12" width=3D"100.0%" class=3D" column" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; width:100.0%; text-align:left; padding:0; fo=
+nt-family:sans-serif; font-size:15px; line-height:1.5em; color:#37474f" ali=
+gn=3D"left">
+<div class=3D"widget-span widget-type-custom_widget " style=3D"" data-widge=
+t-type=3D"custom_widget">
+<div class=3D"layout-widget-wrapper">
+<div id=3D"hs_cos_wrapper_module_151134718428418" class=3D"hs_cos_wrapper h=
+s_cos_wrapper_widget hs_cos_wrapper_type_custom_widget" style=3D"color: inh=
+erit; font-size: inherit; line-height: inherit;" data-hs-cos-general-type=
+=3D"widget" data-hs-cos-type=3D"custom_widget"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" align=3D"center" bgcolor=3D"#FFFFFF" width=3D"1=
+00%" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso=
+-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; border-s=
+pacing:0; padding:0; width:100%; max-width:560px" class=3D"container">
+=09<tbody><tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-left:6.25%; padding-right:6.25%; width:87.5%; font-size:17px; font-weight:=
+400; line-height:160%; padding-top:25px; padding-bottom:25px; color:#37474f=
+; font-family:'Roboto',Arial,sans-serif" class=3D"paragraph" width=3D"87.5%=
+">
+=09=09       =20
+=09=09=09=09<div style=3D"text-align:left">
+=09=09=09=09    <p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:10=
+0%; -ms-text-size-adjust:100%">V tomto e-mailu naleznete sedmou (z=C3=A1v=
+=C4=9Bre=C4=8Dnou) =C4=8D=C3=A1st cel=C3=A9ho kurzu, ve kter=C3=A9 se zam=
+=C4=9B=C5=99=C3=ADme na zdroje informac=C3=AD.<strong><span><br></span></st=
+rong></p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%; text-align:center" align=3D"center"><strong><br></strong><st=
+rong><span>7</span></strong><strong><span>. =C4=8D=C3=A1st: Zdroje informac=
+=C3=AD a platforma<br></span></strong></p><center><!--HubSpot Call-to-Actio=
+n Code --><strong><span class=3D"hs-cta-wrapper" data-hs-img-pg=3D"0d115f91=
+-ed87-48e8-a683-93d3715d9505" id=3D"hs-cta-wrapper-0d115f91-ed87-48e8-a683-=
+93d3715d9505"><span class=3D"hs-cta-node hs-cta-0d115f91-ed87-48e8-a683-93d=
+3715d9505" id=3D"hs-cta-0d115f91-ed87-48e8-a683-93d3715d9505"><a   href=3D"=
+https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35=
+LBNxqN6L2ZsF5VsrvW95jVnq6lZ3l1W6Wlk6x6mPGTKW1dtZkb5PcGw0W46gJ8H8zPYjzW6nKXX=
+y4bnDMRW666STF5fFRD0W8ZrVG07sHD0qW5222ct3NW-czW7X_Z4s8WnGCXW4X3ry_60YpBhV5M=
+Grr4k8fyhW5x0RL45wH7-LW6S-tDH47MRn6W77Ybly1nCDDyW5ss37m15JDrdW2NHNHj83ZFQnW=
+63ZRq622890zW2nl_mk6kNT46VH9MlJ2B9jq9W8CVNN51b1xTWVrvVtz37LNMtW893Pmg95rpxM=
+N8XFrg3wJk0rW6qgL8Y6BfycsN1RrMZ0hrk5DW27s-J_8MpQ2CW6JCfV22ZtqMcW8yMyf81LlWQ=
+tW3NVpRD4P37stW33s2X_7KHVz7W4KSPQQ4j9CXqN7HmLz1ZlbhMW1M9nWL5k0_tsN7MGxyWV-T=
+nJVfq6wm5s-RyVVTxYXV36BxzqW6h8-nW1NBqVbW1m1h1D8_DssSN1CR3prMVb5nVkjZZz71B9f=
+QW4vRJZP1s_BPFW6ngKR83ngYhsW8Lkp6323hs31W2dGkH01hY6RjVN9wms3BY3W2W96ZGzY2w5=
+mc_W5mMnbW4lwf45f2_tc6804" target=3D"_blank" rel=3D"noopener" style=3D"-web=
+kit-text-size-adjust:100%; -ms-text-size-adjust:100%" data-hs-link-id=3D"0"=
+ data-hs-link-id-v2=3D"E+JHy5Wn"><img class=3D"hs-cta-img" id=3D"hs-cta-img=
+-0d115f91-ed87-48e8-a683-93d3715d9505" style=3D"vertical-align:bottom; -ms-=
+interpolation-mode:bicubic; border-width:0px; margin:0 auto; display:block;=
+ margin-top:20px; margin-bottom:20px; width:auto !important; max-width:100%=
+ !important" mce_noresize=3D"1" src=3D"https://hsctaimages.net/ctas/v2/publ=
+ic/cs/il/?pg=3D0d115f91-ed87-48e8-a683-93d3715d9505&amp;pid=3D2106565&amp;e=
+cid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0e=
+klOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse" alt=3D"P=C5=98EHR=C3=81T 7.=
+ =C4=8C=C3=81ST KURZU" srcset=3D"https://hsctaimages.net/ctas/v2/public/cs/=
+il/?pg=3D0d115f91-ed87-48e8-a683-93d3715d9505&amp;pid=3D2106565&amp;ecid=3D=
+ACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53=
+h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D2 2x, https://hsctaimage=
+s.net/ctas/v2/public/cs/il/?pg=3D0d115f91-ed87-48e8-a683-93d3715d9505&amp;p=
+id=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l=
+2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D=
+3 3x, https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D0d115f91-ed87-48e8=
+-a683-93d3715d9505&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-Rq=
+vV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp=
+;hsic=3Dfalse&amp;dsf=3D4 4x" align=3D"middle" width=3D"auto"></a></span></=
+span><!-- end HubSpot Call-to-Action Code --></strong></center><strong><br>=
+</strong><p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms=
+-text-size-adjust:100%"></p>
+<hr>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%; text-align:left" align=3D"left"><span>M=C5=AF=C5=BEete se ta=
+k=C3=A9 vr=C3=A1tit k p=C5=99edchoz=C3=ADm =C4=8D=C3=A1stem:<br><br></span>=
+</p>
+<div style=3D"text-align: center;"><span><strong>1. =C4=8D=C3=A1st:</strong=
+>&nbsp;<strong>=C3=9Avod do sv=C4=9Bta akciov=C3=A9ho investov=C3=A1n=C3=AD=
+<br></strong><center><!--HubSpot Call-to-Action Code --><span class=3D"hs-c=
+ta-wrapper" data-hs-img-pg=3D"319eccd8-5130-45a0-a368-acb373482685" id=3D"h=
+s-cta-wrapper-319eccd8-5130-45a0-a368-acb373482685"><span class=3D"hs-cta-n=
+ode hs-cta-319eccd8-5130-45a0-a368-acb373482685" id=3D"hs-cta-319eccd8-5130=
+-45a0-a368-acb373482685"><a href=3D"https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt=
+04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2ZsF5VsrvW95jVnq6lZ3psVYfvKj22L=
+ycKW2Yk0VN92mK6gW3lT6Jh13HlrrW1XkCFz76Hfg5W7xCg233sLKz7W7NX82p1gZfcRVj92-r1=
+Pn9krW4ZpSQv6JtWghW8GckLw4bXg6pW5mwlHs3JjXGGN46gDB1CM48BW8BfTC03hcFnQW9g5V9=
+d8mXjl8W2d29jK7VN6sdW8lLH7J8nt5FwW1CFTYW7y37_xW7Q54T21yT5YyN8sd7KKY8v9HN4p0=
+qG-BcWWhW5Bl1QF43-QLFVsc5kk4yZm18W2wnFn46CJxjqW3vx3M07B07_SW1qHlW_3xpXq2N3W=
+m-q5_lrV4W49y4mh2ylXSNW3VC5491_WG4cV3PcTg97Vl9SW5WQrg7358TNJW5rM7FX5plJ95W4=
+WfcW91RNwFbW2Lck4r9kY0SGW8Jk-J61G4C5yW4yMD1m19spnXW3-k5BR2Tl6KrW8FtvLz42t2y=
+vVy10c56TqRPsW3k1Xp62V19btW66Sb7m3SpF9vVKLvjD6yW2c2W5L_Ht790CV7MW2SVr1l3Wb7=
+y-W9bJcHg1pc_ZVW8RpXm09knlg2W7F4x2h8HKjJtW40zB5p81mwBzf123sTH04" target=3D"=
+_blank" rel=3D"noopener" style=3D"-webkit-text-size-adjust:100%; -ms-text-s=
+ize-adjust:100%" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"5aIuAiw7"><img=
+ class=3D"hs-cta-img" id=3D"hs-cta-img-319eccd8-5130-45a0-a368-acb373482685=
+" style=3D"vertical-align:bottom; -ms-interpolation-mode:bicubic; border-wi=
+dth:0px; margin:0 auto; display:block; margin-top:20px; margin-bottom:20px;=
+ width:auto !important; max-width:100% !important" mce_noresize=3D"1" src=
+=3D"https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D319eccd8-5130-45a0-a=
+368-acb373482685&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV=
+_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;h=
+sic=3Dfalse" alt=3D"ZNOVU P=C5=98EHR=C3=81T 1. =C4=8C=C3=81ST" srcset=3D"ht=
+tps://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D319eccd8-5130-45a0-a368-ac=
+b373482685&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWu=
+QC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3D=
+false&amp;dsf=3D2 2x, https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D31=
+9eccd8-5130-45a0-a368-acb373482685&amp;pid=3D2106565&amp;ecid=3DACsprvssQjN=
+U6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=
+=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D3 3x, https://hsctaimages.net/ctas/=
+v2/public/cs/il/?pg=3D319eccd8-5130-45a0-a368-acb373482685&amp;pid=3D210656=
+5&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r=
+8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D4 4x" align=
+=3D"middle" width=3D"auto"></a></span></span><!-- end HubSpot Call-to-Actio=
+n Code --></center><strong><br>2. =C4=8D=C3=A1st: Akcie a ETF</strong><br><=
+/span></div>
+<div style=3D"text-align: center;"><span><center><!--HubSpot Call-to-Action=
+ Code --><span class=3D"hs-cta-wrapper" data-hs-img-pg=3D"54574e17-0824-471=
+a-a24e-584c77d84cb3" id=3D"hs-cta-wrapper-54574e17-0824-471a-a24e-584c77d84=
+cb3"><span class=3D"hs-cta-node hs-cta-54574e17-0824-471a-a24e-584c77d84cb3=
+" id=3D"hs-cta-54574e17-0824-471a-a24e-584c77d84cb3"><a href=3D"https://cz.=
+xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2Zs=
+F5VsrvW95jVnq6lZ3nYW4ZW3_X5L-1xyW2f_Hzk36X1LqW8ZZ3dB4yfdmMW6S1RC86F0HMDW3-z=
+Ldx4x7kF7W4GhPlF6qTTvNW3LScd3271_MCN2wl-LHpdYBpW6sJ_P_7Bv_s9W2YHYDn6GZWrLW7=
+0nQ-b7B5CtxW970xRB5vtnNqW3RGLlf4sKK_qW5B7WZ58dWKQNW1jTDx5697N1jW2hJdl43gcDw=
+BW2fvDjS2mTD1-W8mQfSr23N93gW2xR2Vc1TGzCbN1_vRGJcz2KfV4VD-96z__BzW1336_-3VSL=
+pjW4kGR8F7-73wgW7fY4v17lR866W3QLqHM462wJ0W6s3yzy8t1ZpGVzcDZT2NmMLmW5gtgyx7k=
+MTDfW9g2lqs1dHYSBW8BtmRw6txG4qW8cXrSp1Fw-yNW4zyZKC77t3KcW3XYlQR3SGX1_W2pQ4p=
+h67k6vxW27cvZY99wWm0W65hpF83VSgYTW4xfRsg3Y-FZkVZdb5y8sH3HzW7rY6jM3b78v4W7RK=
+XzK6TH8vBW2tM1_v566NcZVQ4qYN5zBl1RW3Jyb4828XBN_W8--Jq63XwcvbW61_j6f9hMhqzW1=
+nGVGz3mPWFHf2dmW4C04" target=3D"_blank" rel=3D"noopener" style=3D"-webkit-t=
+ext-size-adjust:100%; -ms-text-size-adjust:100%" data-hs-link-id=3D"0" data=
+-hs-link-id-v2=3D"ZyU0CHPE"><img class=3D"hs-cta-img" id=3D"hs-cta-img-5457=
+4e17-0824-471a-a24e-584c77d84cb3" style=3D"vertical-align:bottom; -ms-inter=
+polation-mode:bicubic; border-width:0px; margin:0 auto; display:block; marg=
+in-top:20px; margin-bottom:20px; width:auto !important; max-width:100% !imp=
+ortant" mce_noresize=3D"1" src=3D"https://hsctaimages.net/ctas/v2/public/cs=
+/il/?pg=3D54574e17-0824-471a-a24e-584c77d84cb3&amp;pid=3D2106565&amp;ecid=
+=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklO=
+l53h&amp;hseid=3D321724557&amp;hsic=3Dfalse" alt=3D"ZNOVU P=C5=98EHR=C3=81T=
+ 2. =C4=8C=C3=81ST" srcset=3D"https://hsctaimages.net/ctas/v2/public/cs/il/=
+?pg=3D54574e17-0824-471a-a24e-584c77d84cb3&amp;pid=3D2106565&amp;ecid=3DACs=
+prvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&a=
+mp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D2 2x, https://hsctaimages.n=
+et/ctas/v2/public/cs/il/?pg=3D54574e17-0824-471a-a24e-584c77d84cb3&amp;pid=
+=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v=
+739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D3 =
+3x, https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D54574e17-0824-471a-a=
+24e-584c77d84cb3&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV=
+_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;h=
+sic=3Dfalse&amp;dsf=3D4 4x" align=3D"middle" width=3D"auto"></a></span></sp=
+an><!-- end HubSpot Call-to-Action Code --></center></span></div>
+<div style=3D"text-align: center;"><strong><br>3. =C4=8D=C3=A1st:<span> Co =
+o=C4=8Dek=C3=A1vat od ETF?</span></strong></div>
+<div style=3D"text-align: center;"><strong><center><!--HubSpot Call-to-Acti=
+on Code --><span class=3D"hs-cta-wrapper" data-hs-img-pg=3D"50be1417-110a-4=
+eef-a040-3298a22a6846" id=3D"hs-cta-wrapper-50be1417-110a-4eef-a040-3298a22=
+a6846"><span class=3D"hs-cta-node hs-cta-50be1417-110a-4eef-a040-3298a22a68=
+46" id=3D"hs-cta-50be1417-110a-4eef-a040-3298a22a6846"><a href=3D"https://c=
+z.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2=
+ZsF5VsrvW95jVnq6lZ3nnN9dkzxnSyB50W2lBW3F90vmWTW7ssMTD50nV_GW19BP1X4cnn_9N7d=
+_c-0J_-5tW5ws_1M3SQBnVN5yVt8Rm3nt2W4BRh9V6Rg29fW56spjg6ZFXsnW2WlKYB66-Xp2W4=
+Xc2894pcLSLW8V6P-847K05_W3_9XYs80cXlhW7hnwbl38B2pXN5Z61h6-H7hsW20XBd05p_X6b=
+W5qBp5x2pntmrW39cLVh24gMDSW8-dvJt3mdnK8W2J3pqJ5qHSpCW6yK_8s3sv7bZV9_jVV1PL6=
+j0W6ljm_X1PPx7ZW56nbP41JR85zVZqnvd73TwfBW1TD6ns2Njs75W1Lg4kW7Z2PgZVf8dL48kx=
+yjJW26Hx386j7FgrW3NP05R5LFk-CW5xK5bp4vp-3SW4HCMTB6Cy8YvW32m7K76-3RRQW2cDmJl=
+659hwMW7gsJY-2XQXQCW53PXpF7dz_60W1SQMMr4nVRcdW297_mK4BML96V_7FSN1Z7v_ZW8hzc=
+7T9c_ntyW6-2bCM2XFFrwW8BksGv8sQd8rW6SS1JL2rf60nW4tlJXJ7qH2RhW37Sc_x8MNf42W5=
+Lds3V4Q1pRcf4b5BWR04" target=3D"_blank" rel=3D"noopener" style=3D"-webkit-t=
+ext-size-adjust:100%; -ms-text-size-adjust:100%" data-hs-link-id=3D"0" data=
+-hs-link-id-v2=3D"V8d65R7f"><img class=3D"hs-cta-img" id=3D"hs-cta-img-50be=
+1417-110a-4eef-a040-3298a22a6846" style=3D"vertical-align:bottom; -ms-inter=
+polation-mode:bicubic; border-width:0px; margin:0 auto; display:block; marg=
+in-top:20px; margin-bottom:20px; width:auto !important; max-width:100% !imp=
+ortant" mce_noresize=3D"1" src=3D"https://hsctaimages.net/ctas/v2/public/cs=
+/il/?pg=3D50be1417-110a-4eef-a040-3298a22a6846&amp;pid=3D2106565&amp;ecid=
+=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklO=
+l53h&amp;hseid=3D321724557&amp;hsic=3Dfalse" alt=3D"ZNOVU P=C5=98EHR=C3=81T=
+ 3. =C4=8C=C3=81ST" srcset=3D"https://hsctaimages.net/ctas/v2/public/cs/il/=
+?pg=3D50be1417-110a-4eef-a040-3298a22a6846&amp;pid=3D2106565&amp;ecid=3DACs=
+prvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&a=
+mp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D2 2x, https://hsctaimages.n=
+et/ctas/v2/public/cs/il/?pg=3D50be1417-110a-4eef-a040-3298a22a6846&amp;pid=
+=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v=
+739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D3 =
+3x, https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D50be1417-110a-4eef-a=
+040-3298a22a6846&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV=
+_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;h=
+sic=3Dfalse&amp;dsf=3D4 4x" align=3D"middle" width=3D"auto"></a></span></sp=
+an><!-- end HubSpot Call-to-Action Code --></center></strong><strong><br>4.=
+ =C4=8D=C3=A1st: Jak se orientovat v akc=C3=ADch?</strong></div>
+<div style=3D"text-align: center;"><strong><center><!--HubSpot Call-to-Acti=
+on Code --><span class=3D"hs-cta-wrapper" data-hs-img-pg=3D"d1d4cbe4-ea44-4=
+89a-8622-2a7f34bb7f5b" id=3D"hs-cta-wrapper-d1d4cbe4-ea44-489a-8622-2a7f34b=
+b7f5b"><span class=3D"hs-cta-node hs-cta-d1d4cbe4-ea44-489a-8622-2a7f34bb7f=
+5b" id=3D"hs-cta-d1d4cbe4-ea44-489a-8622-2a7f34bb7f5b"><a href=3D"https://c=
+z.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2=
+ZsF5VsrvW95jVnq6lZ3nZW3Xm29z1xPMxLW40v8Zw8brB2DW5CxQHt5Zt0cYW4LYwV53fB_cdW5=
+h6yDR5TXNWnW93zfBk6SrSVqW8s1QZj2m5X3MW7nz4h92wx0JkVgWszj4zLQpCN7RS8LpYTmBfW=
+244wBS7Rszm9V6Lfnj418XWnW4cN3Zz4m3jpTW6Rbscg1DRBbWVmSH6M1--QPbN7f3znQwzC8QV=
+xb40m73_sC4W6Wjd-q4GNlYRN3vHk5V9z0ZLW4lWvmf3Myg69W6bk98J4d0nQ4W8DwfZv3wSHwS=
+W8SVJB-5chRPPW5J5TJS2BcRNwW5XfbLn4YJhrFW8HpghG23TN4MW99DYZ67n3tT_W72qKQ71Y1=
+xGDW7tCC5634y4DsW3cpRKR7qGwW6W3qKdPC8BxVmBW32n5GX7Lw1qWW7M1Zmw2Y9FgRW5FtZmw=
+72r73wW7qvg2h79vcdyW3-hncY2WCC84W7f_JGP5pj_2dN1mffCH5ggc5W6kK5_28Rr8M3W6rxn=
+4-60zRMZW15GHkb7BjNMmW2MpZdy6qJdYRW4TbSGz8pxNYKW2s2L227JfSXlW8pJZ0f1W8Gd_W9=
+5L1Jd2MTh7Zf6TcW0s04" target=3D"_blank" rel=3D"noopener" style=3D"-webkit-t=
+ext-size-adjust:100%; -ms-text-size-adjust:100%" data-hs-link-id=3D"0" data=
+-hs-link-id-v2=3D"D/fIwwom"><img class=3D"hs-cta-img" id=3D"hs-cta-img-d1d4=
+cbe4-ea44-489a-8622-2a7f34bb7f5b" style=3D"vertical-align:bottom; -ms-inter=
+polation-mode:bicubic; border-width:0px; margin:0 auto; display:block; marg=
+in-top:20px; margin-bottom:20px; width:auto !important; max-width:100% !imp=
+ortant" mce_noresize=3D"1" src=3D"https://hsctaimages.net/ctas/v2/public/cs=
+/il/?pg=3Dd1d4cbe4-ea44-489a-8622-2a7f34bb7f5b&amp;pid=3D2106565&amp;ecid=
+=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklO=
+l53h&amp;hseid=3D321724557&amp;hsic=3Dfalse" alt=3D"ZNOVU P=C5=98EHR=C3=81T=
+ 4. =C4=8C=C3=81ST" srcset=3D"https://hsctaimages.net/ctas/v2/public/cs/il/=
+?pg=3Dd1d4cbe4-ea44-489a-8622-2a7f34bb7f5b&amp;pid=3D2106565&amp;ecid=3DACs=
+prvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&a=
+mp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D2 2x, https://hsctaimages.n=
+et/ctas/v2/public/cs/il/?pg=3Dd1d4cbe4-ea44-489a-8622-2a7f34bb7f5b&amp;pid=
+=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v=
+739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D3 =
+3x, https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3Dd1d4cbe4-ea44-489a-8=
+622-2a7f34bb7f5b&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV=
+_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;h=
+sic=3Dfalse&amp;dsf=3D4 4x" align=3D"middle" width=3D"auto"></a></span></sp=
+an><!-- end HubSpot Call-to-Action Code --></center></strong></div>
+<div style=3D"text-align: center;"><strong><br>5. =C4=8D=C3=A1st: Z=C3=A1kl=
+adn=C3=AD finan=C4=8Dn=C3=AD ukazatele</strong></div>
+<div style=3D"text-align: center;"><strong><center><!--HubSpot Call-to-Acti=
+on Code --><span class=3D"hs-cta-wrapper" data-hs-img-pg=3D"aecb068c-3cbb-4=
+729-9f22-b54802c7c48c" id=3D"hs-cta-wrapper-aecb068c-3cbb-4729-9f22-b54802c=
+7c48c"><span class=3D"hs-cta-node hs-cta-aecb068c-3cbb-4729-9f22-b54802c7c4=
+8c" id=3D"hs-cta-aecb068c-3cbb-4729-9f22-b54802c7c48c"><a href=3D"https://c=
+z.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxqN6L2=
+ZsF5VsrvW95jVnq6lZ3plW7ydZ-q6CcZW8N2PT_tZ9pf9sW3P7vLg5dYG8HW7cBSkj7TSBJhW2l=
+5P8x9h6ZcFW19yypx8Q_SnbW8v-yZg3p897nW3lMzRg3VCb37W6jWzX04lFB2CW4mZXfZ4TFFRW=
+W6_GlVL7-2qkNVQ52wM3K9-QQVrl44t6CSQfMW4qDWzS24nfBQW26FW7z6BynVgW8hF05w44S3P=
+GW3mFmGX1VMPsjN6ygCz7yRQf0W8X51544tDQ1kN7tknHqFX0V-W105_nP1Ftv0WVd8WpH3QnbX=
+XW2vCPH59fp9rdW7SN0MP6gHjD-W5CNZqr1JlzNsW7zpTpf6sdW2WW5LcDm48rdGpkW98CcQ68Y=
+5yWLVY3SVZ58J47_W2ztFbW1QB8rhW8_ZdMp4P68cSW5Hv3q_90W3rhW4VxZld1KWSZ9W2vKzxQ=
+7WfsjlW3x_hzn2ymf1MW4FHcTQ2hW66gW4JJZ1l5myPxkW679lMQ4NnSDLW3vSBz17l1tgFF36v=
+c4m2YQWW8_CgRs266B_YN6XxMX0J_XyxW7Lx-Wz76BTJyW5yk21j4pCgVQW4Rtt2Z8HfyLfW31w=
+f_f63FSCSf87LgM004" target=3D"_blank" rel=3D"noopener" style=3D"-webkit-tex=
+t-size-adjust:100%; -ms-text-size-adjust:100%" data-hs-link-id=3D"0" data-h=
+s-link-id-v2=3D"XD+Dhzg1"><img class=3D"hs-cta-img" id=3D"hs-cta-img-aecb06=
+8c-3cbb-4729-9f22-b54802c7c48c" style=3D"vertical-align:bottom; -ms-interpo=
+lation-mode:bicubic; border-width:0px; margin:0 auto; display:block; margin=
+-top:20px; margin-bottom:20px; width:auto !important; max-width:100% !impor=
+tant" mce_noresize=3D"1" src=3D"https://hsctaimages.net/ctas/v2/public/cs/i=
+l/?pg=3Daecb068c-3cbb-4729-9f22-b54802c7c48c&amp;pid=3D2106565&amp;ecid=3DA=
+CsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h=
+&amp;hseid=3D321724557&amp;hsic=3Dfalse" alt=3D"ZNOVU P=C5=98EHR=C3=81T 5. =
+=C4=8C=C3=81ST" srcset=3D"https://hsctaimages.net/ctas/v2/public/cs/il/?pg=
+=3Daecb068c-3cbb-4729-9f22-b54802c7c48c&amp;pid=3D2106565&amp;ecid=3DACsprv=
+ssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;=
+hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D2 2x, https://hsctaimages.net/=
+ctas/v2/public/cs/il/?pg=3Daecb068c-3cbb-4729-9f22-b54802c7c48c&amp;pid=3D2=
+106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739E=
+Brs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D3 3x, =
+https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3Daecb068c-3cbb-4729-9f22-=
+b54802c7c48c&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcs=
+WuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=
+=3Dfalse&amp;dsf=3D4 4x" align=3D"middle" width=3D"auto"></a></span></span>=
+<!-- end HubSpot Call-to-Action Code --></center></strong></div>
+<div style=3D"text-align: center;"><strong><span><br>6</span><span>. =C4=8D=
+=C3=A1st: Na co myslet p=C5=99i investov=C3=A1n=C3=AD?</span></strong></div=
+>
+<div style=3D"text-align: left;"><strong><span><center><!--HubSpot Call-to-=
+Action Code --><span class=3D"hs-cta-wrapper" data-hs-img-pg=3D"09b3c7b2-f1=
+5c-4c3c-b3ac-6856cccf77ed" id=3D"hs-cta-wrapper-09b3c7b2-f15c-4c3c-b3ac-685=
+6cccf77ed"><span class=3D"hs-cta-node hs-cta-09b3c7b2-f15c-4c3c-b3ac-6856cc=
+cf77ed" id=3D"hs-cta-09b3c7b2-f15c-4c3c-b3ac-6856cccf77ed"><a href=3D"https=
+://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35LBNxq=
+N6L2ZsF5VsrvW95jVnq6lZ3kZN6NB978VYhsVW9d4mC41TCC8RN1hmCh-nJX2vMrYVLNXmyj0N2=
+mC8hmNrtYkW5qvjP11v2vVxW2kqNrj1lklqKVXdXds821yFrVKy7tK62cbmNW5NnYPy95SFyKF3=
+TRHbTrldBMsBQDsJbFggW7VXgb75rLs6PW2hL8zK8q4_0bW1QXgMg7s3KP6N6zbv_CM506FW1Bg=
+RCd7ST0q5W7S-DB92vps4TW2Ns9Bc3YYzDrW7Lq7sc3nGrFnW958pTV60GTzDW5s9gHG1TpSMFW=
+2pGsd991Sgj9W9gy9lX1b7GZpW1YJ0Gz72scT4W2JWR-34Hh2FCW2zwqwT5fQRrfW21GNxK25d8=
+m0W89Td-71ypm6TW6mQFHQ1wcvjKW8TRrbB2kHMBnW8NcTXm1J9GgrW2CtCSl5TZwlfW42ybXf4=
+tHNNBW4tztG31cWYnpW5lvstX3hzL7mW35nVGK7s_dr2W2BvG8f5FMSBbW8j7Zf66k15mWW2Vs1=
+ZT3gB14KW4Hw02S26BfzQW4xSzR26W4kdlW8DTbJs3P2dxgN7vtdT3Jm3TpW7xRpz56xXV8_W8b=
+0j2d5nMVdtf2ZNf-R04" target=3D"_blank" rel=3D"noopener" style=3D"-webkit-te=
+xt-size-adjust:100%; -ms-text-size-adjust:100%" data-hs-link-id=3D"0" data-=
+hs-link-id-v2=3D"9mdxskPt"><img class=3D"hs-cta-img" id=3D"hs-cta-img-09b3c=
+7b2-f15c-4c3c-b3ac-6856cccf77ed" style=3D"vertical-align:bottom; -ms-interp=
+olation-mode:bicubic; border-width:0px; margin:0 auto; display:block; margi=
+n-top:20px; margin-bottom:20px; width:auto !important; max-width:100% !impo=
+rtant" mce_noresize=3D"1" src=3D"https://hsctaimages.net/ctas/v2/public/cs/=
+il/?pg=3D09b3c7b2-f15c-4c3c-b3ac-6856cccf77ed&amp;pid=3D2106565&amp;ecid=3D=
+ACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53=
+h&amp;hseid=3D321724557&amp;hsic=3Dfalse" alt=3D"ZNOVU P=C5=98EHR=C3=81T 6.=
+ =C4=8C=C3=81ST" srcset=3D"https://hsctaimages.net/ctas/v2/public/cs/il/?pg=
+=3D09b3c7b2-f15c-4c3c-b3ac-6856cccf77ed&amp;pid=3D2106565&amp;ecid=3DACsprv=
+ssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;=
+hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D2 2x, https://hsctaimages.net/=
+ctas/v2/public/cs/il/?pg=3D09b3c7b2-f15c-4c3c-b3ac-6856cccf77ed&amp;pid=3D2=
+106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcsWuQC_hjVUSO0UY47-l2v739E=
+Brs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=3Dfalse&amp;dsf=3D3 3x, =
+https://hsctaimages.net/ctas/v2/public/cs/il/?pg=3D09b3c7b2-f15c-4c3c-b3ac-=
+6856cccf77ed&amp;pid=3D2106565&amp;ecid=3DACsprvssQjNU6neTLe4TW-nc-RqvV_dcs=
+WuQC_hjVUSO0UY47-l2v739EBrs0r8mxzA0eklOl53h&amp;hseid=3D321724557&amp;hsic=
+=3Dfalse&amp;dsf=3D4 4x" align=3D"middle" width=3D"auto"></a></span></span>=
+<!-- end HubSpot Call-to-Action Code --></center></span></strong></div>
+=09=09=09=09</div>
+=09=09</td>
+=09</tr>
+</tbody></table></div>
+</div><!--end layout-widget-wrapper -->
+</div><!--end widget-span -->
+   </td>
+           </tr>
+    </tbody></table>
+   </td>
+</tr>
+<tr>
+<td align=3D"left" valign=3D"top" class=3D"bodyContent" width=3D"100%" cols=
+pan=3D"12" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100=
+%; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#37474f; font-family:s=
+ans-serif; font-size:15px; line-height:150%; text-align:left">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" clas=
+s=3D"templateColumnWrapper" style=3D"-webkit-text-size-adjust:100%; -ms-tex=
+t-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-coll=
+apse:collapse !important">
+            <tbody><tr>
+<td valign=3D"top" colspan=3D"12" width=3D"100.0%" class=3D" column" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; width:100.0%; text-align:left; padding:0; fo=
+nt-family:sans-serif; font-size:15px; line-height:1.5em; color:#37474f" ali=
+gn=3D"left">
+<div class=3D"widget-span widget-type-custom_widget " style=3D"" data-widge=
+t-type=3D"custom_widget">
+<div class=3D"layout-widget-wrapper">
+<div id=3D"hs_cos_wrapper_module_172716886367014" class=3D"hs_cos_wrapper h=
+s_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; f=
+ont-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widge=
+t" data-hs-cos-type=3D"module"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" align=3D"center" bgcolor=3D"#FFFFFF" width=3D"100%" style=3D"-w=
+ebkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0p=
+t; mso-table-rspace:0pt; border-collapse:collapse; border-spacing:0; paddin=
+g:0; width:100%; max-width:560px" class=3D"container">
+=09<!-- IMAGE -->
+=09<!-- Image text color should be opposite to background color. Set your u=
+rl, image src, alt and title. Alt text should fit the image size. Real imag=
+e size should be x2 (wrapper x2). Do not set height for flexible images (in=
+cluding "auto"). URL format: http://domain.com/?utm_source=3D0&utm_medium=
+=3Demail&utm_content=3D0&utm_campaign=3D0 -->
+=09
+=09=09<tbody><tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-top:20px" class=3D"hero"><img border=3D"0" vspace=3D"0" hspace=3D"0" src=
+=3D"https://cz.xtb.com/hs-fs/hubfs/CZ_email%20footer_MWC_2025_570x125_1.5.p=
+ng?width=3D1120&amp;upscale=3Dtrue&amp;name=3DCZ_email%20footer_MWC_2025_57=
+0x125_1.5.png" alt=3D"Please enable images to view this content" title=3D"C=
+Z_email footer_MWC_2025_570x125_1.5" width=3D"560" style=3D"vertical-align:=
+bottom; width:100% !important; max-width:560px; color:#000000; font-size:13=
+px; margin:0; padding:0; outline:none; text-decoration:none; -ms-interpolat=
+ion-mode:bicubic; border:none; display:block"></td>
+=09    </tr>
+=09
+<!-- End of WRAPPER -->
+</tbody></table></div>
+</div><!--end layout-widget-wrapper -->
+</div><!--end widget-span -->
+   </td>
+           </tr>
+    </tbody></table>
+   </td>
+</tr>
+<!--end body wrapper -->
+                                            </tbody></table>
+                                        </td>
+                                    </tr>
+                                </tbody></table>
+                                <!-- End Template Wrapper -->
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align=3D"center" valign=3D"top" style=3D"-w=
+ebkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0p=
+t; mso-table-rspace:0pt">
+                                <!-- Begin Template Footer -->
+                                <div class=3D"footer-container-wrapper">
+</div><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" id=3D"footerTable" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-=
+adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:co=
+llapse !important; background-color:#f4f4f4; color:#000000; font-family:san=
+s-serif; font-size:12px; line-height:120%; padding-top:20px; padding-right:=
+20px; padding-bottom:20px; padding-left:20px; text-align:center" bgcolor=3D=
+"#f4f4f4" align=3D"center">
+                                    <tbody><tr>
+<td align=3D"left" valign=3D"top" class=3D"bodyContent" width=3D"100%" cols=
+pan=3D"12" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100=
+%; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#37474f; font-family:s=
+ans-serif; font-size:15px; line-height:150%; text-align:left">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%" clas=
+s=3D"templateColumnWrapper" style=3D"-webkit-text-size-adjust:100%; -ms-tex=
+t-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt; border-coll=
+apse:collapse !important">
+            <tbody><tr>
+<td valign=3D"top" colspan=3D"12" width=3D"100.0%" class=3D" column" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; mso-table-lsp=
+ace:0pt; mso-table-rspace:0pt; width:100.0%; text-align:left; padding:0; fo=
+nt-family:sans-serif; font-size:15px; line-height:1.5em; color:#37474f" ali=
+gn=3D"left">
+<div class=3D"widget-span widget-type-custom_widget " style=3D"" data-widge=
+t-type=3D"custom_widget">
+<div class=3D"layout-widget-wrapper">
+<div id=3D"hs_cos_wrapper_module_169055487040421" class=3D"hs_cos_wrapper h=
+s_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; f=
+ont-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widge=
+t" data-hs-cos-type=3D"module"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" align=3D"center" width=3D"100%" style=3D"-webkit-text-size-adju=
+st:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:=
+0pt; border-collapse:collapse; border-spacing:0; padding:0; width:100%; max=
+-width:560px" class=3D"wrapper">
+=09<tbody><tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-left:6.25%; padding-right:6.25%; width:87.5%; font-size:17px; font-weight:=
+400; line-height:120%; padding-top:20px; padding-bottom:20px; color:#37474f=
+; font-family:'Roboto',Arial,sans-serif" class=3D"footer" width=3D"87.5%">
+=09=09    <div style=3D"text-align: center;">
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%"><span>M=C3=A1te n=C4=9Bjak=C3=A9 dotazy?</span></p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%"><span>V p=C5=99=C3=ADpad=C4=9B jak=C3=BDchkoliv dotaz=C5=AF =
+se na n=C3=A1s nev=C3=A1hejte obr=C3=A1tit!</span><br><span>P=C5=99ejeme V=
+=C3=A1m =C3=BAsp=C4=9B=C5=A1n=C3=A9 obchodov=C3=A1n=C3=AD!</span></p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%"><span>XTB =C4=8Cesk=C3=A1 republika</span></p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%"><span>Tel: 800 900 110</span></p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%"><span>e-mail:&nbsp;</span><a rel=3D"nofollow noreferrer noop=
+ener" target=3D"_blank" href=3D"mailto:sales@xtb.cz" class=3D"Xx" dir=3D"lt=
+r" data-display=3D"sales@xtb.cz" data-sanitized=3D"mailto:sales@xtb.cz" tab=
+index=3D"-1" style=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:1=
+00%; color:#000000" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"KJKBHgBp">s=
+ales@xtb.cz</a></p>
+</div>
+=09=09</td>
+=09</tr>
+=09<tr>
+=09=09<td align=3D"center" valign=3D"top" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; margin:0; padding:0; padding=
+-left:6.25%; padding-right:6.25%; width:87.5%; padding-top:25px" class=3D"s=
+ocial-icons" width=3D"87.5%"><table width=3D"320" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" align=3D"center" style=3D"-webkit-text-size-adjust=
+:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0p=
+t; border-collapse:collapse; border-spacing:0; padding:0">
+=09=09=09<tbody><tr>
+=09=09=09=09<!-- ICON 1 -->
+=09=09=09=09<td align=3D"center" valign=3D"middle" style=3D"-webkit-text-si=
+ze-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-=
+rspace:0pt; margin:0; padding:0; padding-left:7px; padding-right:7px; borde=
+r-collapse:collapse; border-spacing:0; width:25%" width=3D"25%"><a target=
+=3D"_blank" href=3D"https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W=
+2fCmCQ64nznSW3mxgk35LBNxqN6L2Zrs3qgz0W6N1vHY6lZ3m8W5cNX9Z8_GFtlW7Y8p-T3YLNV=
+fW3sQnSS1NRBZjW5syKq-7GRq27W86-n2-5vYyXLW87Wn-V2dGc8YW97_Ksv83kkL8W37lJyV2r=
+VrDwW1Jlns06632WbW7NSrx36nMlc2W2GHFPG4MgD-SW6VJYZC6_93FMW55CZTg15M6HjW2XJgV=
+Y87h2G6V4f6226BXHwPW1Tpx0394lz59W7_ZgmS5Ln21JW729XVj2XVx6mW2x3p0p2kwHhGW840=
+JGL1Xq-pQW30MXwm3DCXKPW37GSC54-fKxGf3l577l04" style=3D"-webkit-text-size-ad=
+just:100%; -ms-text-size-adjust:100%; color:#000000; text-decoration:none" =
+data-hs-link-id=3D"0" data-hs-link-id-v2=3D"lSd99L3O"><img border=3D"0" vsp=
+ace=3D"0" hspace=3D"0" style=3D"vertical-align:bottom; padding:0; margin:0;=
+ outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; border=
+:none; display:inline-block; color:#000000; width:29px!important; height:29=
+px!important" alt=3D"F" title=3D"Facebook" width=3D"29" height=3D"29" src=
+=3D"https://cz.xtb.com/hs-fs/hubfs/FB_new.png?width=3D58&amp;height=3D58&am=
+p;upscale=3Dtrue&amp;name=3DFB_new.png"></a></td>
+=09=09=09=09<!-- ICON 2 -->
+=09=09=09=09<td align=3D"center" valign=3D"middle" style=3D"-webkit-text-si=
+ze-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-=
+rspace:0pt; margin:0; padding:0; padding-left:10px; padding-right:10px; bor=
+der-collapse:collapse; border-spacing:0; width:25%" width=3D"25%"><a target=
+=3D"_blank" href=3D"https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W=
+2fCmCQ64nznSW3mxgk35LBNxqN6L2Zrs3qgz0W6N1vHY6lZ3pZV4J6m55SZnm7N1rjNdsvyRTQW=
+3wML6v2Vw0HCW2tML013NBMXKW13K7cy6LthTXW161ZX87F4nN4W1CLtNL1NsJtjW6ybd8m6kzS=
+1dW8KYDyv4GYkMwW56QH2L6XdtC6W2GktFD1hNQ4QW87B-807x3mlnW2_2Rjj4ZkqXmVWj2Sn5z=
+PvGXW4zmtFd6GXr50W7-N8b967ZWn8W2Kmmr054xg2-N5tjlk6Hx5WDW23_bFb4P2P16W7m_WTM=
+7wLtS2W8Zj_Kr884lxYW21xtz_47lJrcf9m1NFM04" style=3D"-webkit-text-size-adjus=
+t:100%; -ms-text-size-adjust:100%; color:#000000; text-decoration:none" dat=
+a-hs-link-id=3D"0" data-hs-link-id-v2=3D"HBhuOB3k"><img border=3D"0" vspace=
+=3D"0" hspace=3D"0" style=3D"vertical-align:bottom; padding:0; margin:0; ou=
+tline:none; text-decoration:none; -ms-interpolation-mode:bicubic; border:no=
+ne; display:inline-block; color:#000000; width:29px!important; height:29px!=
+important" alt=3D"T" title=3D"Twitter" width=3D"29" height=3D"29" src=3D"ht=
+tps://cz.xtb.com/hs-fs/hubfs/X_new.png?width=3D58&amp;height=3D58&amp;upsca=
+le=3Dtrue&amp;name=3DX_new.png"></a></td>=09=09=09=09
+=09=09=09=09<!-- ICON 3 -->
+=09=09=09=09<td align=3D"center" valign=3D"middle" style=3D"-webkit-text-si=
+ze-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-=
+rspace:0pt; margin:0; padding:0; padding-left:10px; padding-right:10px; bor=
+der-collapse:collapse; border-spacing:0; width:25%" width=3D"25%"><a target=
+=3D"_blank" href=3D"https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W=
+2fCmCQ64nznSW3mxgk35LBNxqN6L2Zrs3qgz0W6N1vHY6lZ3lTW11mFyW3MZZjPW41BnFJ1333y=
+BW1V395z8VbqZmW7Gk06190qgd0VTf1Fc8TsK8FW3V36Qz6F0x3KVRTF5M2bq1SZW6X-mY467TH=
+c7W1QQ0Kd2N96HlW216CHk8Yz5v7W86cZvz2-G5MvW1qlW9s1-YkgyW5GZyZL3hKJ-qW4RBkY84=
+jvvK-W1wnyWb2JD5DcV8CS4p4sDxhgW96dSFc4Sg15kW1JSRsG2wVc9GN3rWzSH3Cd2FW2nlhBX=
+9jgHS8W7drWRl4BdD2yW8pmRYf4cPhD4f59dqNY04" style=3D"-webkit-text-size-adjus=
+t:100%; -ms-text-size-adjust:100%; color:#000000; text-decoration:none" dat=
+a-hs-link-id=3D"0" data-hs-link-id-v2=3D"DAPHizrd"><img border=3D"0" vspace=
+=3D"0" hspace=3D"0" style=3D"vertical-align:bottom; padding:0; margin:0; ou=
+tline:none; text-decoration:none; -ms-interpolation-mode:bicubic; border:no=
+ne; display:inline-block; color:#000000; width:29px!important; height:29px!=
+important" alt=3D"G" title=3D"YouTube" width=3D"29" height=3D"29" src=3D"ht=
+tps://cz.xtb.com/hs-fs/hubfs/YT_new.png?width=3D58&amp;height=3D58&amp;upsc=
+ale=3Dtrue&amp;name=3DYT_new.png"></a></td>
+       =20
+        <!-- ICON 4 -->
+=09=09=09=09<td align=3D"center" valign=3D"middle" style=3D"-webkit-text-si=
+ze-adjust:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-=
+rspace:0pt; margin:0; padding:0; padding-left:10px; padding-right:10px; bor=
+der-collapse:collapse; border-spacing:0; width:25%" width=3D"25%"><a target=
+=3D"_blank" href=3D"https://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W=
+2fCmCQ64nznSW3mxgk35LBNxqN6L2ZrM3qgz0W7lCdLW6lZ3kPW5nJDNs1nQT1pW9jKkNs29j9p=
+BW6pCHCl1f_9XPW5fbZmP7GCWZlW23Gxrd6jfM3GW4jdCDV6DR6LdW7p04XZ4Vqjk6N3pR7RW9T=
+C93VQcx-v4Y6KW1W8BjW-T2pWXdWW4nHwht5Y2XWkVlgg--5jF_NqW8SlzrV8_g4GRW2BkN3B64=
+gSpLW3y_bJC5fq7HZW6CgNr62PHJhWW88rh882wK6RLW1ssjw81mM1x7W8zp8L91LPVHhW1788m=
+s2CX4Z4W2bzk-Q37F1n3W5Mhqv14Hf1mzW38YRHq9kyy3_W4RlWp92r9qTCf5d0fWR04" style=
+=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; color:#000000=
+; text-decoration:none" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"Jtch/2I=
+5"><img border=3D"0" vspace=3D"0" hspace=3D"0" style=3D"vertical-align:bott=
+om; padding:0; margin:0; outline:none; text-decoration:none; -ms-interpolat=
+ion-mode:bicubic; border:none; display:inline-block; color:#000000; width:2=
+9px!important; height:29px!important" alt=3D"I" title=3D"Instagram" width=
+=3D"29" height=3D"29" src=3D"https://cz.xtb.com/hs-fs/hubfs/IG_new.png?widt=
+h=3D58&amp;height=3D58&amp;upscale=3Dtrue&amp;name=3DIG_new.png"></a></td>
+=09=09=09</tr>
+=09=09=09</tbody></table>
+=09=09</td>
+=09</tr>
+=09<tr>
+=09=09<td align=3D"left" valign=3D"top" style=3D"-webkit-text-size-adjust:1=
+00%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:0pt;=
+ text-align:left; border-collapse:collapse; border-spacing:0; margin:0; pad=
+ding:0; padding-left:6.25%; padding-right:6.25%; width:87.5%; font-size:17p=
+x; font-weight:400; line-height:150%; padding-top:20px; padding-bottom:20px=
+; color:#37474f; font-family:'Roboto',Arial,sans-serif" class=3D"footer" wi=
+dth=3D"87.5%">
+=09=09    <p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -m=
+s-text-size-adjust:100%">Rozd=C3=ADlov=C3=A9 smlouvy jsou komplexn=C3=AD n=
+=C3=A1stroje a v d=C5=AFsledku pou=C5=BEit=C3=AD finan=C4=8Dn=C3=AD p=C3=A1=
+ky jsou spojeny s vysok=C3=BDm rizikem rychl=C3=A9ho vzniku finan=C4=8Dn=C3=
+=AD ztr=C3=A1ty.<strong> U 75 % =C3=BA=C4=8Dt=C5=AF retailov=C3=BDch invest=
+or=C5=AF do=C5=A1lo p=C5=99i obchodov=C3=A1n=C3=AD s rozd=C3=ADlov=C3=BDmi =
+smlouvami u tohoto poskytovatele ke vzniku ztr=C3=A1ty. </strong>M=C4=9Bli =
+byste zv=C3=A1=C5=BEit, zda rozum=C3=ADte tomu, jak rozd=C3=ADlov=C3=A9 sml=
+ouvy funguj=C3=AD, a zda si m=C5=AF=C5=BEete dovolit vysok=C3=A9 riziko ztr=
+=C3=A1ty sv=C3=BDch finan=C4=8Dn=C3=ADch prost=C5=99edk=C5=AF.<br>P=C5=99i =
+investi=C4=8Dn=C3=ADch rozhodnut=C3=ADch byste m=C4=9Bli pou=C5=BE=C3=ADvat=
+ vlastn=C3=AD =C3=BAsudek. V=C3=ADce informac=C3=AD naleznete v Prohl=C3=A1=
+=C5=A1en=C3=AD o v=C4=9Bdom=C3=AD o investi=C4=8Dn=C3=ADch rizic=C3=ADch, k=
+ter=C3=A9 je k dispozici na webov=C3=BDch str=C3=A1nk=C3=A1ch <a  href=3D"h=
+ttps://cz.xtb.com/e3t/Ctc/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64nznSW3mxgk35L=
+BNxqN6L2ZrM3qgz0W7lCdLW6lZ3nZW26ymdq5t2nnXW506VYL8M4SYRW3Pc4ms8B7KvyN219Cyt=
+1dCz2W2Q-6x35YNM8TW18mXLz7Z2NQlW7wc4db2jbSG_W7xnzLM43g0zrW64Z1BX7SgLr0W15X8=
+4g7rWFySM63W0BLClNLMfx41RVKmjTN4gG3M2fS0y2W1Y7bnR6dVT03N5S2bzk_K3T-N6dv2FgF=
+8HRdW6_19vl4K-dJ4W5rcrkl1vTnFqW2PVqc-6tY9NtW5gsnD58HD1hcW307hS77Fw_lRW71k-R=
+D3N7XMmW2Mk1Cf4zSY6MW4fJLwB95DjGJf3V-M6R04" rel=3D"noopener" style=3D"-webk=
+it-text-size-adjust:100%; -ms-text-size-adjust:100%; color:#000000" data-hs=
+-link-id=3D"0" data-hs-link-id-v2=3D"S46UVMm9" target=3D"_blank">https://ww=
+w.xtb.com/cz/pravni-informace</a>.<br>Tato zpr=C3=A1va p=C5=99edstavuje obc=
+hodn=C3=AD informace a byla V=C3=A1m zasl=C3=A1na, proto=C5=BEe jste souhla=
+sili s p=C5=99ij=C3=ADm=C3=A1n=C3=ADm t=C4=9Bchto informac=C3=AD od spole=
+=C4=8Dnosti XTB S.A. a subjekt=C5=AF z kapit=C3=A1lov=C3=A9 skupiny XTB.<br=
+>Korespondence je zaznamen=C3=A1v=C3=A1na a m=C5=AF=C5=BEe b=C3=BDt zp=C5=
+=99=C3=ADstupn=C4=9Bna na vy=C5=BE=C3=A1d=C3=A1n=C3=AD po dobu 5 let.<br>Te=
+nto e-mail byl zasl=C3=A1n spole=C4=8Dnost=C3=AD XTB S.A., adresa: ul. Pros=
+ta 67, 00-838 Var=C5=A1ava, Polsko.</p>
+            <p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; =
+-ms-text-size-adjust:100%">_<span>&nbsp;_&nbsp;</span>_ _ _</p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%">Obdr=C5=BEeli jste na=C5=A1i e-mailovou zpr=C3=A1vu, proto=
+=C5=BEe jste se p=C5=99ihl=C3=A1sili k odb=C4=9Bru informa=C4=8Dn=C3=ADho b=
+ulletinu. Aktualizujte<a href=3D"https://cz.xtb.com/hs/preferences-center/e=
+n/page?data=3DW2nXS-N30h-GqW2CYGQQ41DvXPW365SJt2qV670W3ZHQCj47WK02W4ryzgt38=
+yPvQW2sB9353XPn1FW3XvXXv49SwLJW23rzcR2YfSMvW3jx6Dy1QlHSbW1_prY23JJLFyW2-CRg=
+l4rjHwnW4rzl6B2Kqf5yW3NSj191NlWm7W43Hc-42xLRCsW3W4NqN2-qqcXW1Y-mct2xB6vmW25=
+3KQg2-N7wZW25dVwZ1QdWzdW3jcvKK1YZ0KBW2nXPQH2t49FrW2RlhFd3LPbVyW2qQp-13P7VXW=
+W34BV8m2zFM4cW1XwGMC20ZVLTW4fRhPP4pr5Y0W2sN85V349P3HW2RzQQB2xyy3NW3_KKpj1Z0=
+sGDW1L5Rqh3LG3RBW343XSf2zsf_qW43xfCB1SkdBWW4r9yzb2YpnYGW21lG-W3b1cb4W23jnyc=
+3LHpKLW2Kr0V_4hg-X3W3SMgQg2TsLc4W38ltVX1Vs-v6W3j8zHC3DN6lrW1_pr7w2B0bNSW1LC=
+t2W2Wrgr8W47y5kx34B0fNW41Kr_F2nGdR6W3T5TTm1V3Pt8W2WgXJS4cxFhcW32npxS3y-P-wW=
+2-C2vy1LdQGvW2xZ6N230t885W25kY-f41SwKvW2MDdFy3Kbq64W3gxJb32KTlrlW2qSyMP3QCC=
+mGW3-0cjL1ZbStqW4mKLT44fr0CyW4kt6_53XPT5yW3gyzP24ppsW70&amp;utm_campaign=3D=
+Campaigns%20Local&amp;utm_source=3Dhs_automation&amp;utm_medium=3Demail&amp=
+;utm_content=3D321724557&amp;_hsenc=3Dp2ANqtz-8uF3VJC7LpT2MC_yRNMNCQb2E6o3w=
+uHaox7QwMaRNXV20HhkWB5c9bUIjnroKIeQty3VW17K3QVKZB4hzg9m1qioXMZA&amp;_hsmi=
+=3D321724557" rel=3D"noopener" style=3D"-webkit-text-size-adjust:100%; -ms-=
+text-size-adjust:100%; color:#000000" data-hs-link-id=3D"0" data-hs-link-id=
+-v2=3D"qjPJqCop" target=3D"_blank"> odb=C4=9Bry e-mail=C5=AF</a> abyste zvo=
+lili, kter=C3=BD newsletter chcete nad=C3=A1le dost=C3=A1vat, nebo se zareg=
+istrujte do na=C5=A1ich informa=C4=8Dn=C3=ADch bulletin=C5=AF. <a href=3D"h=
+ttps://cz.xtb.com/hs/preferences-center/en/direct?data=3DW2nXS-N30h-GqW2CYG=
+QQ41DvXPW365SJt2qV670W3ZHQCj47WK02W4ryzgt38yPvQW2sB9353XPn1FW3XvXXv49SwLJW2=
+3rzcR2YfSMvW3jx6Dy1QlHSbW1_prY23JJLFyW2-CRgl4rjHwnW4rzl6B2Kqf5yW3NSj191NlWm=
+7W43Hc-42xLRCsW3W4NqN2-qqcXW1Y-mct2xB6vmW253KQg2-N7wZW25dVwZ1QdWzdW3jcvKK1Y=
+Z0KBW2nXPQH2t49FrW2RlhFd3LPbVyW2qQp-13P7VXWW34BV8m2zFM4cW1XwGMC20ZVLTW4fRhP=
+P4pr5Y0W2sN85V349P3HW2RzQQB2xyy3NW3_KKpj1Z0sGDW1L5Rqh3LG3RBW343XSf2zsf_qW43=
+xfCB1SkdBWW4r9yzb2YpnYGW21lG-W3b1cb4W23jnyc3LHpKLW2Kr0V_4hg-X3W3SMgQg2TsLc4=
+W38ltVX1Vs-v6W3j8zHC3DN6lrW1_pr7w2B0bNSW1LCt2W2Wrgr8W47y5kx34B0fNW41Kr_F2nG=
+dR6W3T5TTm1V3Pt8W2WgXJS4cxFhcW32npxS3y-P-wW2-C2vy1LdQGvW2xZ6N230t885W25kY-f=
+41SwKvW2MDdFy3Kbq64W3gxJb32KTlrlW2qSyMP3QCCmGW3-0cjL1ZbStqW4mKLT44fr0CyW4kt=
+6_53XPT5yW3gyzP24ppsW70&amp;utm_campaign=3DCampaigns%20Local&amp;utm_source=
+=3Dhs_automation&amp;utm_medium=3Demail&amp;utm_content=3D321724557&amp;_hs=
+enc=3Dp2ANqtz-8uF3VJC7LpT2MC_yRNMNCQb2E6o3wuHaox7QwMaRNXV20HhkWB5c9bUIjnroK=
+IeQty3VW17K3QVKZB4hzg9m1qioXMZA&amp;_hsmi=3D321724557" rel=3D"noopener" sty=
+le=3D"-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; color:#0000=
+00" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"SFRZzEXk" target=3D"_blank"=
+>Odhl=C3=A1sit se z ve=C5=A1ker=C3=A9 komunikace</a>.</p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%">&nbsp;</p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%">&nbsp;</p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%">&nbsp;</p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%">&nbsp;</p>
+<p style=3D"margin-bottom: 1em; -webkit-text-size-adjust:100%; -ms-text-siz=
+e-adjust:100%">&nbsp;</p>
+=09=09</td>
+=09</tr>
+</tbody></table></div>
+</div><!--end layout-widget-wrapper -->
+</div><!--end widget-span -->
+   </td>
+           </tr>
+    </tbody></table>
+   </td>
+</tr>
+<!--end footer wrapper -->
+                                    <tr>
+                                        <td style=3D"-webkit-text-size-adju=
+st:100%; -ms-text-size-adjust:100%; mso-table-lspace:0pt; mso-table-rspace:=
+0pt"></td>
+                                    </tr>
+                                </tbody></table>
+                                <!-- End Template Footer -->
+                            </td>
+                        </tr>
+                    </tbody></table>
+                    <!-- End Template Container -->
+                </td>
+            </tr>
+        </tbody></table>
+   =20
+<img src=3D"https://cz.xtb.com/e3t/Cto/GA+113/cfnqt04/VVZRRH4gf3d1W2fCmCQ64=
+nznSW3mxgk35LBNxqW6L2Zby3CVTxs112" alt=3D"" width=3D"1" height=3D"1" border=
+=3D"0" style=3D"display:none!important;min-height:1px!important;width:1px!i=
+mportant;border-width:0!important;margin-top:0!important;margin-bottom:0!im=
+portant;margin-right:0!important;margin-left:0!important;padding-top:0!impo=
+rtant;padding-bottom:0!important;padding-right:0!important;padding-left:0!i=
+mportant"></body></html>
+------=_Part_1034442_1924559791.1773418003450--
+

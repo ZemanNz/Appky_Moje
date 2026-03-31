@@ -4,10 +4,11 @@ Jednoduchý a moderní lokální webový server v Pythonu (Flask) pro rychlé ob
 
 ## ✨ Funkce
 - **Obousměrné sdílení textu:** Vlož text na PC a zkopíruj ho na mobilu (nebo naopak).
-- **Sdílení souborů a fotek:** Nahraj obrázek či dokument a rovnou si jej stáhni na druhém zařízení.
+- **Sdílení souborů a fotek:** Nahraj obrázek či vícero dokumentů najednou a rovnou si je stáhni na druhém zařízení.
+- **Nahrávání i stahování složek:** Plná podpora přenosu celých složek (z počítače) se zachováním jejich struktury. Veškerý nahraný obsah si navyše můžeš stáhnout jediným kliknutím jako automaticky vytvořený `.zip` archiv.
 - **Automatický QR kód:** Po spuštění se na PC automaticky otevře webový prohlížeč s velkým QR kódem pro snadné připojení mobilu.
 - **Detekce portů:** Pokud běží víc instancí nebo je port obsazený, aplikace si automaticky najde jiný volný port a nikdy nespadne.
-- **Samočištění:** Aplikace se chová slušně k tvému disku. Všechny dočasně nahrané soubory se automaticky smažou při vypnutí serveru.
+- **Samočištění:** Aplikace se chová slušně k tvému disku. Všechny dočasně nahrané soubory a složky se automaticky smažou při vypnutí serveru.
 
 ---
 

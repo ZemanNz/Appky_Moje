@@ -7,7 +7,8 @@ import io
 import signal
 import atexit
 import shutil
-from flask import Flask, render_template_string, request, send_from_directory
+import zipfile
+from flask import Flask, render_template_string, request, send_from_directory, send_file
 import qrcode
 
 app = Flask(__name__)
@@ -243,9 +244,16 @@ HTML_TEMPLATE = """
                     </div>
                     
                     <div>
-                        <label style="font-weight: 500; font-size: 14px; color: #718096; margin-bottom: 5px; display: block;">Nahrát soubor</label>
+                        <label style="font-weight: 500; font-size: 14px; color: #718096; margin-bottom: 5px; display: block;">Nahrát soubor(y)</label>
                         <div class="file-upload">
-                            <input type="file" name="file" id="fileInput" title="Klikni pro výběr souboru/fotky">
+                            <input type="file" name="files" id="fileInput" multiple title="Klikni pro výběr souborů/fotek">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label style="font-weight: 500; font-size: 14px; color: #718096; margin-bottom: 5px; display: block;">Nebo nahrát celou složku (PC prohlížeče)</label>
+                        <div class="file-upload">
+                            <input type="file" name="files" id="folderInput" webkitdirectory directory multiple title="Klikni pro výběr složky">
                         </div>
                     </div>
                     
@@ -266,6 +274,7 @@ HTML_TEMPLATE = """
                     <div>
                         <label style="font-weight: 500; font-size: 14px; color: #718096; margin-bottom: 5px; display: block;">Uložené soubory</label>
                         {% if files %}
+                        <a href="/download_all" class="btn-download" style="display: block; margin-bottom: 10px; background: #ed8936; text-align: center; padding: 10px; font-weight: bold;">📦 Stáhnout úplně vše (ZIP)</a>
                         <ul class="file-list">
                             {% for f in files %}
                             <li>
@@ -352,16 +361,36 @@ def index():
             shared_text = text
             message = "Aktualizováno! 🎉"
             
-        # Zpracování přijatého souboru
-        file = request.files.get('file')
-        if file and file.filename != '':
-            filename = file.filename
-            filepath = os.path.join(app.config['UPLOAD_FOLDER'], filename)
-            file.save(filepath)
-            message = "Úspěšně nahráno! 🎉"
+        # Zpracování přijatých souborů a složek
+        uploaded_files = request.files.getlist('files')
+        saved_count = 0
+        
+        for file in uploaded_files:
+            if file and file.filename != '':
+                # Zachovat strukturu složek (z webkitdirectory)
+                safe_name = os.path.normpath(file.filename).lstrip('/')
+                if '..' in safe_name or safe_name.startswith('/'):
+                    safe_name = os.path.basename(file.filename)
+                
+                filepath = os.path.join(app.config['UPLOAD_FOLDER'], safe_name)
+                # Vytvořit podsložky, pokud existují
+                os.makedirs(os.path.dirname(filepath), exist_ok=True)
+                
+                file.save(filepath)
+                saved_count += 1
+                
+        if saved_count > 0:
+            message = f"Úspěšně nahráno: {saved_count} souborů! 🎉"
 
-    # Seznam nahraných souborů
-    files = os.listdir(app.config['UPLOAD_FOLDER'])
+    # Seznam nahraných souborů (rekurzivně přes podadresáře)
+    files = []
+    for root, _, filenames in os.walk(app.config['UPLOAD_FOLDER']):
+        for f in filenames:
+            full_path = os.path.join(root, f)
+            rel_path = os.path.relpath(full_path, app.config['UPLOAD_FOLDER'])
+            files.append(rel_path)
+            
+    # Seřadit od nejnovějších
     files.sort(key=lambda x: os.path.getmtime(os.path.join(app.config['UPLOAD_FOLDER'], x)), reverse=True)
 
     # Detekce, zda jsme na PC (localhost)
@@ -390,6 +419,26 @@ def index():
 def download_file(filename):
     """Endpoint pro stáhnutí souboru na zařízení."""
     return send_from_directory(app.config['UPLOAD_FOLDER'], filename, as_attachment=True)
+
+@app.route('/download_all')
+def download_all():
+    """Zabalí celou složku uploads do jednoho ZIP souboru a pošle ho ke stažení."""
+    memory_file = io.BytesIO()
+    with zipfile.ZipFile(memory_file, 'w', zipfile.ZIP_DEFLATED) as zf:
+        for root, _, filenames in os.walk(app.config['UPLOAD_FOLDER']):
+            for filename in filenames:
+                file_path = os.path.join(root, filename)
+                # Chceme v ZIPu zachovat strukturu, takže přidáme cestu relativně k uploads
+                arcname = os.path.relpath(file_path, app.config['UPLOAD_FOLDER'])
+                zf.write(file_path, arcname)
+    
+    memory_file.seek(0)
+    return send_file(
+        memory_file, 
+        mimetype='application/zip',
+        as_attachment=True,
+        download_name='sdilene_soubory.zip'
+    )
 
 @app.route('/shutdown', methods=['POST'])
 def shutdown():
